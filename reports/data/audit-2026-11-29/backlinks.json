@@ -1,0 +1,11 @@
+{
+  "source": "DataForSEO backlinks/summary/live, live backlinks incl. subdomains, 29 Nov 2026",
+  "summary": [
+    {"domain": "meditron.ch", "rank": 203, "backlinks": 213, "referring_domains": 118, "referring_main_domains": 112, "broken": 3, "spam_score": 26},
+    {"domain": "smdmedical.ch", "rank": 262, "backlinks": 2296, "referring_domains": 128, "referring_main_domains": 120, "broken": 1, "spam_score": 2},
+    {"domain": "artmedicalsuisse.ch", "rank": 18, "backlinks": 73, "referring_domains": 62, "referring_main_domains": 59, "broken": 0, "spam_score": 55},
+    {"domain": "medidor.ch", "rank": 247, "backlinks": 1464, "referring_domains": 280, "referring_main_domains": 273, "broken": 23, "spam_score": 10},
+    {"domain": "praximedico.ch", "rank": 125, "backlinks": 775, "referring_domains": 108, "referring_main_domains": 104, "broken": 0, "spam_score": 7}
+  ],
+  "meditron_top_referring_domains": ["sgum-ssum.ch (174, 3 links)", "swiss-sonodays.ch (159, 16)", "robuta.com (44, 18)", "sohoschweiz.com (44, 1)", "sgr-ssr.ch (31, 2)", "hellotender.eu (23, 1)", "jeffarzt.ch (23, 1)", "thestewi.ch (15, 2)", "bbscongress.ch (12, 12)", "ssrpm.ch (3, 4)", "rheumaliga.ch / ligues-rhumatisme.ch / reumatismo.ch (0, 1 each)", "ssipm.ch (0, 8)", "plus about 25 spam domains (casino, pharma, link lists), rank 0"]
+}
