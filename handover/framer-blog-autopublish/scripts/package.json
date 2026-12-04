@@ -1,0 +1,8 @@
+{
+  "name": "framer-blog-autopublish",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "discover": "node discover.mjs", "queue": "node queue.mjs", "push": "node push-article.mjs", "publish-next": "node publish-next.mjs" },
+  "dependencies": { "framer-api": "^0.1.30", "dotenv": "^16.4.5" }
+}

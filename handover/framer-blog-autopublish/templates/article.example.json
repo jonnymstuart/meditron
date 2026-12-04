@@ -1,0 +1,16 @@
+{
+  "slug": "how-to-make-friends-in-a-new-city",
+  "date": "2026-12-09",
+  "author": "<Author name, must exist in blog.config.json authors>",
+  "image": "how-to-make-friends-in-a-new-city.jpg",
+  "imageAlt": "Five friends talking over dinner at a long table",
+  "langs": {
+    "en": {
+      "title": "How to make friends in a new city (without forcing it)",
+      "excerpt": "Moving somewhere new is lonely at first. Here is what actually helps, from small dinners to regular circles.",
+      "metaTitle": "How to make friends in a new city | Resonate",
+      "metaDescription": "Practical ways to meet people after a move: small dinners, regular groups and how to turn a first meeting into a friendship.",
+      "body": "<p>Short intro answering the question in two sentences.</p><h2>Why is it hard to make friends as an adult?</h2><p>...</p><h2>Frequently asked questions</h2><h3>How long does it take to make a close friend?</h3><p>...</p>"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_help": "Copy to scripts/blog.config.json and fill in from `node discover.mjs`. IDs, not names. Remove keys you don't use.",
+  "site": "https://www.joinresonate.co",
+  "blogPath": "/blog",
+  "collection": "<collection id of the blog, e.g. AbC123xyz>",
+  "defaultLocale": "en",
+  "locales": {},
+  "_locales_example": { "pt": "<locale id from discover.mjs>", "de": "<locale id>" },
+  "fields": {
+    "title": "<field id: Title (string)>",
+    "body": "<field id: Content / Body (formattedText)>",
+    "date": "<field id: Published date (date)>",
+    "excerpt": "<field id: Excerpt / Summary (string), optional>",
+    "image": "<field id: Cover image (image), optional>",
+    "author": "<field id: Author (collectionReference), optional>",
+    "metaTitle": "<field id, optional>",
+    "metaDescription": "<field id, optional>"
+  },
+  "authors": { "<Author name as written in articles>": "<item id in the authors collection>" },
+  "extraFields": { "_example_fixed_category": { "type": "enum", "value": "<enum case id>" } },
+  "timezone": "Europe/Lisbon",
+  "publishDays": ["Mon", "Wed", "Fri"],
+  "articlesDir": "content/blog/articles",
+  "imagesDir": "content/blog/images",
+  "backlog": "content/blog/backlog.md"
+}
