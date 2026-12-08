@@ -53,6 +53,9 @@ The redirects reach the live site with the next production publish.
 - Job pages: own titles (merged by Jonny today).
 
 ## For Meditron to proofread
+- New drafts, German master plus EN/FR/IT, all `review: draft`:
+  - Samsung V6, V5 and V4 pages to the V8 standard (description, specifications, highlights, why Meditron, 4 FAQs): `content/<lang>/products/samsung-v6.md`, `samsung-v5.md`, `samsung-v4.md`. Facts only from the current product data and the V7/V6/V5 comparison article; no feature names beyond those.
+  - Category page "Ultraschallgeräte für Praxis und Spital" (systems by speciality, console/compact/handheld, new/pre-owned/leasing, price factors without prices, service, 5 FAQs): `content/de/ultraschallgeraete.md`, `content/en/ultrasound-machines.md`, `content/fr/echographes.md`, `content/it/ecografi.md`. Proposed addresses /de/ultraschallgeraete, /ultrasound-machines, /fr/echographes, /it/ecografi. One question for Meditron: which Esaote models to name for veterinary use.
 - /products title and description in DE/FR/IT.
 - Solution page copy drafts (`reports/2026-11-30-hub-copy-review.md`).
 
