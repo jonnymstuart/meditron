@@ -46,7 +46,7 @@ await withFramer(async (f) => {
       const rewrite = (h) => { const r = fix(h); if (!r || r.href === h) return h; if (!r.href) { issues.push(`${col.name}/${it.slug}: ${h} (${r.note})`); return h; } n++; if (r.note) issues.push(`${col.name}/${it.slug}: ${h} → ${r.href} (${r.note})`); if (sample.length < 10) sample.push(`${h} → ${r.href}`); return r.href; };
       const nv = fv.type === "link" ? rewrite(v) : v.replace(/href="([^"]+)"/g, (a, h) => `href="${rewrite(h)}"`);
       if (nv === v) continue;
-      const u = (upd[`${col.id}|${it.id}`] ??= { col, id: it.id, fieldData: {} });
+      const u = (upd[`${col.id}|${it.id}`] ??= { col, id: it.id, draft: it.draft, fieldData: {} });
       const fd = (u.fieldData[fid] ??= { type: fv.type, value: fv.value, valueByLocale: {} });
       if (id) fd.valueByLocale[id] = { action: "set", value: nv }; else fd.value = nv;
     }
@@ -54,7 +54,7 @@ await withFramer(async (f) => {
   sample.forEach(x => console.log(" ", x)); issues.forEach(x => console.log(" !", x));
   console.log("links rewritten:", n, "| items:", Object.keys(upd).length);
   if (dry || !n) return;
-  const byCol = {}; for (const u of Object.values(upd)) (byCol[u.col.id] ??= { col: u.col, rows: [] }).rows.push({ id: u.id, fieldData: u.fieldData });
+  const byCol = {}; for (const u of Object.values(upd)) (byCol[u.col.id] ??= { col: u.col, rows: [] }).rows.push({ id: u.id, draft: u.draft, fieldData: u.fieldData }); // keep draft status: addItems without it un-drafts (8 Dec)
   for (const { col, rows } of Object.values(byCol)) { await col.addItems(rows); console.log("written", col.name, rows.length); }
   // Read back: count old-style links left.
   let left = 0;

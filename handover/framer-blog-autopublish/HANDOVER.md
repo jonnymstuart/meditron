@@ -163,6 +163,7 @@ Give each task a name like "Resonate blog: draft (Mon)" and "Resonate blog: publ
 - **Read back every write.** "Applied cleanly" or a resolved promise doesn't prove the value stuck. Both scripts read back.
 - **Use IDs, never names.** Field names get edited in the CMS; IDs don't change.
 - **CMS text and translations go through `collection.addItems`** with `{ type, value, valueByLocale }`. Always include `value` (the default language), even when only changing a translation. `setLocalizationData` returns success for CMS text fields but changes nothing.
+- **Always pass `draft` in `addItems`.** An update without `draft` takes the item out of draft, so the next publish takes it live (Meditron, 8 Dec: a link fix published two articles days early). Pass the item's current `draft` value on every write.
 - **Reference fields** (author) need the target item's ID on write, though they read back as slugs.
 - **Links in rich text:** a relative link like `/pt/blog/x` gets turned into an internal page link and loses the language prefix. Use absolute URLs for links that must stay in a language.
 - **Canvas changes** (`framer.agent.applyChanges`) create a branch automatically and have to be merged. The blog scripts don't touch the canvas: CMS writes go straight to main and go live at the next publish.

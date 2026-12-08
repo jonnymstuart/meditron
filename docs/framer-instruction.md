@@ -80,7 +80,7 @@ const items = await col.getItems();              // item.slug, item.slugByLocale
 
 **Write the CMS, including translations**
 ```js
-await col.addItems([{ id: item.id, fieldData: {
+await col.addItems([{ id: item.id, draft: item.draft, fieldData: {
   [fieldId]: { type: "string", value: "English text",
     valueByLocale: { [deLocaleId]: { action: "set", value: "Deutscher Text" } } }
 }}]);
@@ -151,6 +151,7 @@ The agent layer also has `f.agent.publish({ action: "preview" })` then `{ action
 - **Some values are stored as plain text, not bindings:**
   - `altText="var(--variable-…)"` ends up literally in the HTML. Leave `altText` unset so the CMS image's own alt text is used.
   - `SET text="<h2>…</h2>"` stores the tags as text and drops the style. Use plain text plus `textStylePreset`.
+- **Always pass `draft` when updating items with `addItems`.** An update without `draft` takes the item out of draft, and the next publish takes it live. Pass the item's current value (`draft: item.draft`) on every write.
 - **`setLocalizationData` doesn't work for CMS text fields.** It returns no error but changes nothing. Use `collection.addItems` with `valueByLocale`. It does work for page and component text and for image alt text.
 - **Links in rich text:** a relative link like `/de/products/x` is turned into an internal page link and loses the `/de`. Use absolute URLs (`https://www.example.com/de/products/x`) when the language matters.
 - **The default locale's slug is ""**, and the others are e.g. `de`, `fr`, `it`. In code components, `useLocaleInfo()` gives the active locale.
