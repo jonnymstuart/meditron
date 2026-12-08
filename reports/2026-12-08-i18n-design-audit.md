@@ -78,3 +78,22 @@ False positives checked and dropped: the home ticker labels outside the viewport
 4. **[P2] /impeccable adapt**: stacked spec table on phones, menu label budget and collapse point, "Request an offer" in the phone menu.
 5. **[P2] /impeccable optimize**: /products server-side paging.
 6. **[P1/P2] /impeccable polish**: footer and grey-text contrast, heading levels, cookie banner leading.
+
+## Fixes applied, 8 Dec (on staging; live with the next production publish)
+
+| # | Finding | Fix | Script |
+|---|---|---|---|
+| 1 | No hyphenation (DE/FR/IT) | Site CSS: `hyphens: auto` for all text on `lang` de/fr/it, words of 8+ letters, 4+ letters each side. Tested in Chromium on the live pages: "Veranstal-tungen", "appunta-menti" | `scripts/framer/i18n-css.mjs` |
+| 2 | "Send message" wraps in French | Form button (all 10 states): inner frame sizes to the label, minimum 225px; label on one line | `form-button-hug.mjs` |
+| 2 | "Load more" fixed at 200px | Code override: minimum 200px, sizes to label, one line (typecheck clean, read back) | `loadmore-width.mjs` |
+| 3 | French stats run off phones | "14+", "35+", "1M+" in every language; unit translated as before | `stats-numerals.mjs` |
+| 4 | Tags at 8px | Text style Tags/Tags: 12px on tablet and phone (desktop 16px unchanged) | `tags-min-size.mjs` |
+| 5 | Footer line 2.9:1 | Copyright line opacity 50% → 75% (about 4.8:1); year 2025 → 2026 in all languages | `contrast-fixes.mjs`, `footer-year.mjs` |
+| 7 | Words glued at hidden line breaks | Space before every forced line break in DE/FR/IT texts (118) | `br-spaces.mjs` |
+| 8 | Spec labels break on phones | New "Stacked" variant of the Details component (label above value), used on the phone breakpoint of product pages | `spec-table-stacked.mjs` |
+| 10 | No offer button in the phone menu | "Request an offer" under the phone menu links, full width, 4 languages | `nav-phone-cta.mjs` |
+| 12 | Grey text 3.9–4.49:1 | Colour styles Secondary and Text/Secondary #636b75 → #585f69 (4.7–6.2:1) | `contrast-fixes.mjs` |
+
+For Meditron (wording, not changed): findings 6, 7 (news intro, German home heading) and 9 (French and Italian menu labels): `reports/2026-12-08-ui-glossary-proposal.md`.
+
+Not done yet: 11 heading levels (h2 → h5 on the brand cards; needs heading styles with the right tag), 13 /products paging (rewrite of the sort and load-more override), 14 article titles on phones, 15 cookie banner (Framer's own component).
