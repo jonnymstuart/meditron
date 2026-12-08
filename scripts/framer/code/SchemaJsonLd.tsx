@@ -17,6 +17,14 @@ interface SchemaJsonLdProps {
 
 const SITE = "https://www.meditron.ch"
 
+// Folder names per locale (localized in Framer on 8 Dec 2026), and the ultrasound solution slug used as the
+// "Solutions" crumb. Keep in step with the page paths in Framer.
+const FOLDERS: Record<string, { products: string; news: string; solutions: string; ultrasound: string }> = {
+    en: { products: "products", news: "news-events", solutions: "solutions", ultrasound: "ultrasound" },
+    de: { products: "produkte", news: "aktuelles", solutions: "loesungen", ultrasound: "ultraschall" },
+    fr: { products: "produits", news: "actualites", solutions: "solutions", ultrasound: "echographie" },
+    it: { products: "prodotti", news: "news-ed-eventi", solutions: "soluzioni", ultrasound: "ecografia" },
+}
 // Breadcrumb names per locale (schema only; the visible navigation is unchanged).
 const CRUMBS: Record<string, { home: string; products: string; news: string; solutions: string }> = {
     en: { home: "Home", products: "Products", news: "News & Events", solutions: "Solutions" },
@@ -40,13 +48,14 @@ export default function SchemaJsonLd(props: SchemaJsonLdProps) {
     const root = isEn ? SITE : `${SITE}/${activeLocale.slug}`
     const inLanguage = isEn ? "en" : `${lang}-CH`
     const L = CRUMBS[isEn ? "en" : lang] || CRUMBS.en
-    const base = kind === "product" ? `${root}/products/` : kind === "article" ? `${root}/news-events/` : `${root}/solutions/`
+    const F = FOLDERS[isEn ? "en" : lang] || FOLDERS.en
+    const base = kind === "product" ? `${root}/${F.products}/` : kind === "article" ? `${root}/${F.news}/` : `${root}/${F.solutions}/`
     const url = base + slug
     const crumbs = kind === "product"
-        ? [[L.home, root + "/"], [L.products, root + "/products"], [name, url]]
+        ? [[L.home, root + "/"], [L.products, `${root}/${F.products}`], [name, url]]
         : kind === "article"
-          ? [[L.home, root + "/"], [L.news, root + "/news-events"], [name, url]]
-          : [[L.home, root + "/"], [L.solutions, root + "/solutions/ultrasound"], [name, url]]
+          ? [[L.home, root + "/"], [L.news, `${root}/${F.news}`], [name, url]]
+          : [[L.home, root + "/"], [L.solutions, `${root}/${F.solutions}/${F.ultrasound}`], [name, url]]
     const graph: any[] = [
         {
             "@type": "BreadcrumbList",

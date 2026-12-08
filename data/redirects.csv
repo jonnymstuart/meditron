@@ -71,3 +71,146 @@ from,to,status,reason,added
 /it/news-events/samsung-ultrasound-price-switzerland,/it/news-events/prezzo-ecografo-samsung-svizzera,301,localised slug,2026-10-05
 /it/news-events/new-or-pre-owned-ultrasound-system,/it/news-events/ecografo-nuovo-o-usato,301,localised slug,2026-10-05
 /it/news-events/samsung-hera-z20-or-v8-gynaecology,/it/news-events/samsung-hera-z20-o-v8-ginecologia,301,localised slug,2026-10-05
+# --- 2026-12-08: DE/FR/IT URLs localized in the 10:26 UTC publish; old addresses returned 404 (scripts/locale-slug-redirects.py) ---
+/products/pro-mam-21-steps,/solutions/radiology,301,product removed from the CMS,2026-12-08
+/products/pro-digimam,/solutions/radiology,301,product removed from the CMS,2026-12-08
+/products/pro-dent-set,/solutions/radiology,301,product removed from the CMS,2026-12-08
+/products/resolution-patterns,/solutions/radiology,301,product removed from the CMS,2026-12-08
+/products/pro-stand,/solutions/radiology,301,product removed from the CMS,2026-12-08
+/products/pro-star,/solutions/radiology,301,product removed from the CMS,2026-12-08
+/products/pro-rf-al-21,/solutions/radiology,301,product removed from the CMS,2026-12-08
+/products/pro-rf-stand,/solutions/radiology,301,product removed from the CMS,2026-12-08
+/products/pro-rf-rack,/solutions/radiology,301,product removed from the CMS,2026-12-08
+/products/pro-rf-11-steps,/solutions/radiology,301,product removed from the CMS,2026-12-08
+/products/pro-rf-21-steps,/solutions/radiology,301,product removed from the CMS,2026-12-08
+/products/pro-rf-tomo,/solutions/radiology,301,product removed from the CMS,2026-12-08
+/products/pro-rf-focalspot,/solutions/radiology,301,product removed from the CMS,2026-12-08
+/products/pro-rf-mtf-mini,/solutions/radiology,301,product removed from the CMS,2026-12-08
+/products/pro-rf-mtf,/solutions/radiology,301,product removed from the CMS,2026-12-08
+/products/pro-rf-chestcdrh,/solutions/radiology,301,product removed from the CMS,2026-12-08
+/products/pro-rf-aapm-15,/solutions/radiology,301,product removed from the CMS,2026-12-08
+/products/pm12-personnel-gamma-portal-monitor,/solutions/industrial-solutions,301,product removed from the CMS,2026-12-08
+/products/fht-1388-s-modular-radiation-portal-monitors,/solutions/industrial-solutions,301,product removed from the CMS,2026-12-08
+/de/privacy-policy,/de/datenschutz,301,localized page path,2026-12-08
+/de/purpose,/de/unsere-mission,301,localized page path,2026-12-08
+/de/team,/de/ueber-uns,301,localized page path,2026-12-08
+/de/contact,/de/kontakt,301,localized page path,2026-12-08
+/de/products,/de/produkte,301,localized page path,2026-12-08
+/de/news-events,/de/aktuelles,301,localized page path,2026-12-08
+/de/jobs/servicetechniker,/de/jobs/servicetechniker-in,301,localized slug, closest slug (0.91),2026-12-08
+/de/jobs/logistiktechniker,/de/jobs/logistiker-techniker,301,localized slug, closest slug (0.92),2026-12-08
+/de/jobs/customer-consultant-ultrasound-chd,/de/jobs/kundenberater-ultraschall,301,localized slug, closest slug (0.94),2026-12-08
+/de/solutions/ultrasound,/de/loesungen/ultraschall,301,localized slug, same item,2026-12-08
+/de/solutions/radiotherapy,/de/loesungen/strahlentherapie,301,localized slug, same item,2026-12-08
+/de/solutions/radiology,/de/loesungen/radiologie,301,localized slug, same item,2026-12-08
+/de/solutions/biomedical-testing,/de/loesungen/biomedizinische-tests,301,localized slug, same item,2026-12-08
+/de/solutions/industrial-solutions,/de/loesungen/industrielle-loesungen,301,localized slug, same item,2026-12-08
+/de/products/pro-mam-21-steps,/de/loesungen/radiologie,301,product removed from the CMS,2026-12-08
+/de/products/pro-digimam,/de/loesungen/radiologie,301,product removed from the CMS,2026-12-08
+/de/products/pro-dent-set,/de/loesungen/radiologie,301,product removed from the CMS,2026-12-08
+/de/products/resolution-patterns,/de/loesungen/radiologie,301,product removed from the CMS,2026-12-08
+/de/products/pro-stand,/de/loesungen/radiologie,301,product removed from the CMS,2026-12-08
+/de/products/pro-star,/de/loesungen/radiologie,301,product removed from the CMS,2026-12-08
+/de/products/pro-rf-al-21,/de/loesungen/radiologie,301,product removed from the CMS,2026-12-08
+/de/products/pro-rf-stand,/de/loesungen/radiologie,301,product removed from the CMS,2026-12-08
+/de/products/pro-rf-rack,/de/loesungen/radiologie,301,product removed from the CMS,2026-12-08
+/de/products/pro-rf-11-steps,/de/loesungen/radiologie,301,product removed from the CMS,2026-12-08
+/de/products/pro-rf-21-steps,/de/loesungen/radiologie,301,product removed from the CMS,2026-12-08
+/de/products/pro-rf-tomo,/de/loesungen/radiologie,301,product removed from the CMS,2026-12-08
+/de/products/pro-rf-focalspot,/de/loesungen/radiologie,301,product removed from the CMS,2026-12-08
+/de/products/pro-rf-mtf-mini,/de/loesungen/radiologie,301,product removed from the CMS,2026-12-08
+/de/products/pro-rf-mtf,/de/loesungen/radiologie,301,product removed from the CMS,2026-12-08
+/de/products/pro-rf-chestcdrh,/de/loesungen/radiologie,301,product removed from the CMS,2026-12-08
+/de/products/pro-rf-aapm-15,/de/loesungen/radiologie,301,product removed from the CMS,2026-12-08
+/de/products/pm12-personnel-gamma-portal-monitor,/de/loesungen/industrielle-loesungen,301,product removed from the CMS,2026-12-08
+/de/products/fht-1388-s-modular-radiation-portal-monitors,/de/loesungen/industrielle-loesungen,301,product removed from the CMS,2026-12-08
+/de/news-events/4-broken-fingers.-2-broken-wrists.-1-broken-shoulder.,/de/aktuelles/4-gebrochene-finger-2-handgelenke-1-schulter,301,localized slug, same item,2026-12-08
+/de/news-events/mindray-meditron---we-just-made-it-official,/de/aktuelles/mindray-meditron-jetzt-ist-es-offiziell,301,localized slug, same item,2026-12-08
+/de/news-events/35-years-of-meditron,/de/aktuelles/35-jahre-meditron,301,localized slug, same item,2026-12-08
+/de/news-events/meditron-ist-der-exklusive-esaote-vertriebspartner-fuer-veterinaer-ultraschall-in-der-schweiz,/de/aktuelles/meditron-esaote-exklusivdistributor-veterinaer-ultraschall-schweiz,301,localized slug, closest slug (0.74),2026-12-08
+/de/news-events/1-000-samsung-ultrasound-systems-installed-in-switzerland-by-meditron,/de/aktuelles/ueber-1000-samsung-ultraschallsysteme-in-der-schweiz-installiert,301,localized slug, same item,2026-12-08
+/de/news-events/welcome-stephen,/de/aktuelles/willkommen-stephen,301,localized slug, same item,2026-12-08
+/fr/privacy-policy,/fr/politique-de-confidentialite,301,localized page path,2026-12-08
+/fr/purpose,/fr/notre-mission,301,localized page path,2026-12-08
+/fr/team,/fr/a-propos,301,localized page path,2026-12-08
+/fr/products,/fr/produits,301,localized page path,2026-12-08
+/fr/news-events,/fr/actualites,301,localized page path,2026-12-08
+/fr/jobs/customer-consultant-ultrasound-chd,/fr/emplois/conseiller-client-echographie,301,localized slug, closest slug (0.94),2026-12-08
+/fr/solutions/ultrasound,/fr/solutions/echographie,301,localized slug, same item,2026-12-08
+/fr/solutions/radiotherapy,/fr/solutions/radiotherapie,301,localized slug, same item,2026-12-08
+/fr/solutions/radiology,/fr/solutions/radiologie,301,localized slug, same item,2026-12-08
+/fr/solutions/biomedical-testing,/fr/solutions/tests-biomedicaux,301,localized slug, same item,2026-12-08
+/fr/solutions/industrial-solutions,/fr/solutions/solutions-industrielles,301,localized slug, same item,2026-12-08
+/fr/products/pro-mam-21-steps,/fr/solutions/radiologie,301,product removed from the CMS,2026-12-08
+/fr/products/pro-digimam,/fr/solutions/radiologie,301,product removed from the CMS,2026-12-08
+/fr/products/pro-dent-set,/fr/solutions/radiologie,301,product removed from the CMS,2026-12-08
+/fr/products/resolution-patterns,/fr/solutions/radiologie,301,product removed from the CMS,2026-12-08
+/fr/products/pro-stand,/fr/solutions/radiologie,301,product removed from the CMS,2026-12-08
+/fr/products/pro-star,/fr/solutions/radiologie,301,product removed from the CMS,2026-12-08
+/fr/products/pro-rf-al-21,/fr/solutions/radiologie,301,product removed from the CMS,2026-12-08
+/fr/products/pro-rf-stand,/fr/solutions/radiologie,301,product removed from the CMS,2026-12-08
+/fr/products/pro-rf-rack,/fr/solutions/radiologie,301,product removed from the CMS,2026-12-08
+/fr/products/pro-rf-11-steps,/fr/solutions/radiologie,301,product removed from the CMS,2026-12-08
+/fr/products/pro-rf-21-steps,/fr/solutions/radiologie,301,product removed from the CMS,2026-12-08
+/fr/products/pro-rf-tomo,/fr/solutions/radiologie,301,product removed from the CMS,2026-12-08
+/fr/products/pro-rf-focalspot,/fr/solutions/radiologie,301,product removed from the CMS,2026-12-08
+/fr/products/pro-rf-mtf-mini,/fr/solutions/radiologie,301,product removed from the CMS,2026-12-08
+/fr/products/pro-rf-mtf,/fr/solutions/radiologie,301,product removed from the CMS,2026-12-08
+/fr/products/pro-rf-chestcdrh,/fr/solutions/radiologie,301,product removed from the CMS,2026-12-08
+/fr/products/pro-rf-aapm-15,/fr/solutions/radiologie,301,product removed from the CMS,2026-12-08
+/fr/products/pm12-personnel-gamma-portal-monitor,/fr/solutions/solutions-industrielles,301,product removed from the CMS,2026-12-08
+/fr/products/fht-1388-s-modular-radiation-portal-monitors,/fr/solutions/solutions-industrielles,301,product removed from the CMS,2026-12-08
+/fr/news-events/4-broken-fingers.-2-broken-wrists.-1-broken-shoulder.,/fr/actualites/4-doigts-casses-2-poignets-casses-1-epaule-cassee,301,localized slug, same item,2026-12-08
+/fr/news-events/mindray-meditron---we-just-made-it-official,/fr/actualites/mindray-meditron-cest-officiel,301,localized slug, same item,2026-12-08
+/fr/news-events/35-years-of-meditron,/fr/actualites/35-ans-de-meditron,301,localized slug, same item,2026-12-08
+/fr/news-events/meditron-est-le-distributeur-exclusif-desaote-pour-lechographie-veterinaire-en-suisse,/fr/actualites/meditron-distributeur-exclusif-esaote-echographie-veterinaire-suisse,301,localized slug, closest slug (0.89),2026-12-08
+/fr/news-events/1-000-samsung-ultrasound-systems-installed-in-switzerland-by-meditron,/fr/actualites/plus-de-1000-systemes-echographie-samsung-installes-en-suisse,301,localized slug, same item,2026-12-08
+/fr/news-events/welcome-stephen,/fr/actualites/bienvenue-stephen,301,localized slug, same item,2026-12-08
+/it/privacy-policy,/it/informativa-sulla-privacy,301,localized page path,2026-12-08
+/it/purpose,/it/la-nostra-missione,301,localized page path,2026-12-08
+/it/team,/it/chi-siamo,301,localized page path,2026-12-08
+/it/contact,/it/contatti,301,localized page path,2026-12-08
+/it/products,/it/prodotti,301,localized page path,2026-12-08
+/it/news-events,/it/news-ed-eventi,301,localized page path,2026-12-08
+/it/jobs/technicien%C2%B7ne-de-service,/it/posizioni-aperte/tecnico-di-assistenza,301,localized slug, closest slug (0.98),2026-12-08
+/it/jobs/logistiker-techniker,/it/posizioni-aperte/logistico-tecnico,301,localized slug, same item,2026-12-08
+/it/jobs/customer-consultant-ultrasound-chd,/it/posizioni-aperte/consulente-clienti-ecografia,301,localized slug, closest slug (0.94),2026-12-08
+/it/solutions/ultrasound,/it/soluzioni/ecografia,301,localized slug, same item,2026-12-08
+/it/solutions/radiotherapy,/it/soluzioni/radioterapia,301,localized slug, same item,2026-12-08
+/it/solutions/radiology,/it/soluzioni/radiologia,301,localized slug, same item,2026-12-08
+/it/solutions/biomedical-testing,/it/soluzioni/test-biomedici,301,localized slug, same item,2026-12-08
+/it/solutions/industrial-solutions,/it/soluzioni/soluzioni-industriali,301,localized slug, same item,2026-12-08
+/it/products/pro-mam-21-steps,/it/soluzioni/radiologia,301,product removed from the CMS,2026-12-08
+/it/products/pro-digimam,/it/soluzioni/radiologia,301,product removed from the CMS,2026-12-08
+/it/products/pro-dent-set,/it/soluzioni/radiologia,301,product removed from the CMS,2026-12-08
+/it/products/resolution-patterns,/it/soluzioni/radiologia,301,product removed from the CMS,2026-12-08
+/it/products/pro-stand,/it/soluzioni/radiologia,301,product removed from the CMS,2026-12-08
+/it/products/pro-star,/it/soluzioni/radiologia,301,product removed from the CMS,2026-12-08
+/it/products/pro-rf-al-21,/it/soluzioni/radiologia,301,product removed from the CMS,2026-12-08
+/it/products/pro-rf-stand,/it/soluzioni/radiologia,301,product removed from the CMS,2026-12-08
+/it/products/pro-rf-rack,/it/soluzioni/radiologia,301,product removed from the CMS,2026-12-08
+/it/products/pro-rf-11-steps,/it/soluzioni/radiologia,301,product removed from the CMS,2026-12-08
+/it/products/pro-rf-21-steps,/it/soluzioni/radiologia,301,product removed from the CMS,2026-12-08
+/it/products/pro-rf-tomo,/it/soluzioni/radiologia,301,product removed from the CMS,2026-12-08
+/it/products/pro-rf-focalspot,/it/soluzioni/radiologia,301,product removed from the CMS,2026-12-08
+/it/products/pro-rf-mtf-mini,/it/soluzioni/radiologia,301,product removed from the CMS,2026-12-08
+/it/products/pro-rf-mtf,/it/soluzioni/radiologia,301,product removed from the CMS,2026-12-08
+/it/products/pro-rf-chestcdrh,/it/soluzioni/radiologia,301,product removed from the CMS,2026-12-08
+/it/products/pro-rf-aapm-15,/it/soluzioni/radiologia,301,product removed from the CMS,2026-12-08
+/it/products/pm12-personnel-gamma-portal-monitor,/it/soluzioni/soluzioni-industriali,301,product removed from the CMS,2026-12-08
+/it/products/fht-1388-s-modular-radiation-portal-monitors,/it/soluzioni/soluzioni-industriali,301,product removed from the CMS,2026-12-08
+/it/news-events/4-broken-fingers.-2-broken-wrists.-1-broken-shoulder.,/it/news-ed-eventi/4-dita-rotte-2-polsi-rotti-1-spalla-rotta,301,localized slug, same item,2026-12-08
+/it/news-events/mindray-meditron---we-just-made-it-official,/it/news-ed-eventi/mindray-meditron-ora-e-ufficiale,301,localized slug, same item,2026-12-08
+/it/news-events/35-years-of-meditron,/it/news-ed-eventi/35-anni-di-meditron,301,localized slug, same item,2026-12-08
+/it/news-events/meditron-is-esaote-s-exclusive-distributor-for-veterinary-ultrasound-in-switzerland,/it/news-ed-eventi/meditron-distributore-esclusivo-esaote-ecografia-veterinaria-svizzera,301,localized slug, same item,2026-12-08
+/it/news-events/1-000-samsung-ultrasound-systems-installed-in-switzerland-by-meditron,/it/news-ed-eventi/oltre-1000-sistemi-ecografici-samsung-installati-in-svizzera,301,localized slug, same item,2026-12-08
+/it/news-events/welcome-stephen,/it/news-ed-eventi/benvenuto-stephen,301,localized slug, same item,2026-12-08
+/jobs/technicien%C2%B7ne-de-service,/jobs/technicien-ne-de-service,301,job slug changed,2026-12-08
+/jobs/customer-consultant-ultrasound-chd,/jobs/customer-consultant-ultrasound,301,job slug changed,2026-12-08
+/news-events/4-broken-fingers.-2-broken-wrists.-1-broken-shoulder.,/news-events/4-broken-fingers-2-broken-wrists-1-broken-shoulder,301,article slug changed,2026-12-08
+/de/products/*,/de/produkte/:1,301,localized folder name,2026-12-08
+/de/news-events/*,/de/aktuelles/:1,301,localized folder name,2026-12-08
+/fr/products/*,/fr/produits/:1,301,localized folder name,2026-12-08
+/fr/news-events/*,/fr/actualites/:1,301,localized folder name,2026-12-08
+/it/products/*,/it/prodotti/:1,301,localized folder name,2026-12-08
+/it/news-events/*,/it/news-ed-eventi/:1,301,localized folder name,2026-12-08

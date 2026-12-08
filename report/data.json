@@ -5,9 +5,9 @@
     "title": "SEO / GEO report",
     "sub": "Samsung ultrasound · Swiss Google and AI assistants · September 2026 to January 2027"
   },
-  "updated": "2026-11-24",
+  "updated": "2026-12-08",
   "goal": "Be the answer for “Samsung ultrasound” in Swiss Google and in AI assistants (ChatGPT, Gemini, Google AI Overviews) in German, French, Italian and English.",
-  "method": "Every month the same 20 Swiss Google searches and 20 AI prompts are measured the same way: three live Swiss Google queries per term via DataForSEO, best position kept; each prompt sent once to ChatGPT, Gemini and Perplexity with web search on. Numbers are comparable from October 2026 onwards. September is the pre-programme baseline from Semrush and manual checks, shown for context only.",
+  "method": "Every month the same 20 Swiss Google searches and 20 AI prompts are measured the same way: three live Swiss Google queries per term via DataForSEO, best position kept, and since December the typical (middle) position as well; each prompt sent once to ChatGPT, Gemini and Perplexity with web search on. Numbers are comparable from October 2026 onwards. September is the pre-programme baseline from Semrush and manual checks, shown for context only.",
   "kpis": [
     {
       "id": "page1",
@@ -16,7 +16,7 @@
       "unit": "of 20",
       "better": "up",
       "note": "Swiss Google, best of 3 queries",
-      "help": "How many of the 20 tracked Swiss Google searches show meditron.ch in the top 10 results (page 1). Each term is queried three times; the best position counts."
+      "help": "How many of the 20 tracked Swiss Google searches show meditron.ch in the top 10 results (page 1). Each term is queried three times; the best position counts. The tile also gives the typical figure: the middle of the three queries, which is closer to what most searchers see."
     },
     {
       "id": "top20",
@@ -213,7 +213,7 @@
       "short": "Oct",
       "baseline": false,
       "status": "Third reading, 20 October. Page 1 for 9 of 20 tracked Swiss searches (average position 11.2, down from 8.9 a week ago, mostly English terms slipping), named in 18 of 60 AI answers with 20 citations. SMD Medical now holds a top-3 result on 7 of the 20 searches and is named next to Meditron in every 'who sells' answer. Six articles live; the HERA Z20 page with its seven probe pages is on staging.",
-      "source": "DataForSEO, Switzerland, 2026-10-20. Google: 3 live queries per term. AI: ChatGPT gpt-5.5, Gemini 3.5 Flash, Perplexity sonar-pro, web search on.",
+      "source": "DataForSEO, Switzerland, 2026-10-20. Google: 3 live queries per term, best and typical (median) position. AI: ChatGPT gpt-5.5, Gemini 3.5 Flash, Perplexity sonar-pro, web search on.",
       "values": {
         "page1": 9,
         "top20": 11,
@@ -234,6 +234,7 @@
             "keyword": "samsung ultrasound",
             "volume": 10,
             "position": 12,
+            "typical": 28,
             "seen": "3/3",
             "top3": [
               "www.samsunghealthcare.com",
@@ -248,6 +249,7 @@
             "keyword": "samsung ultraschall",
             "volume": 30,
             "position": 9,
+            "typical": 16,
             "seen": "2/3",
             "top3": [
               "smdmedical.ch",
@@ -262,6 +264,7 @@
             "keyword": "échographe samsung",
             "volume": 10,
             "position": 4,
+            "typical": 19,
             "seen": "2/3",
             "top3": [
               "www.medicalexpo.fr",
@@ -276,6 +279,7 @@
             "keyword": "ecografo samsung",
             "volume": 10,
             "position": 1,
+            "typical": 1,
             "seen": "2/3",
             "top3": [
               "smdmedical.ch",
@@ -290,6 +294,7 @@
             "keyword": "samsung ultrasound price",
             "volume": 10,
             "position": null,
+            "typical": null,
             "seen": "0/3",
             "top3": [
               "bimedis.com",
@@ -304,6 +309,7 @@
             "keyword": "samsung ultraschallgerät preis",
             "volume": null,
             "position": 15,
+            "typical": null,
             "seen": "1/3",
             "top3": [
               "medizinio.de",
@@ -318,6 +324,7 @@
             "keyword": "échographe samsung prix",
             "volume": 10,
             "position": null,
+            "typical": null,
             "seen": "0/3",
             "top3": [
               "www.artmedicalsuisse.ch",
@@ -332,6 +339,7 @@
             "keyword": "ecografo samsung prezzo",
             "volume": 0,
             "position": 1,
+            "typical": 1,
             "seen": "2/3",
             "top3": [
               "www.meditron.ch",
@@ -346,6 +354,7 @@
             "keyword": "used ultrasound machine switzerland",
             "volume": null,
             "position": null,
+            "typical": null,
             "seen": "0/3",
             "top3": [],
             "ai_overview": false,
@@ -356,6 +365,7 @@
             "keyword": "ultraschallgerät occasion",
             "volume": 10,
             "position": null,
+            "typical": null,
             "seen": "0/3",
             "top3": [
               "www.medizinoccasionen.ch",
@@ -370,6 +380,7 @@
             "keyword": "échographe occasion suisse",
             "volume": null,
             "position": 3,
+            "typical": null,
             "seen": "1/3",
             "top3": [
               "www.artmedicalsuisse.ch",
@@ -384,6 +395,7 @@
             "keyword": "ecografo usato svizzera",
             "volume": null,
             "position": 1,
+            "typical": null,
             "seen": "1/3",
             "top3": [
               "www.meditron.ch",
@@ -398,6 +410,7 @@
             "keyword": "samsung hera z20",
             "volume": null,
             "position": 24,
+            "typical": 25,
             "seen": "3/3",
             "top3": [
               "global.samsungsuite.com",
@@ -412,6 +425,7 @@
             "keyword": "samsung hera z20",
             "volume": null,
             "position": 10,
+            "typical": 27,
             "seen": "3/3",
             "top3": [
               "global.samsungsuite.com",
@@ -426,6 +440,7 @@
             "keyword": "samsung v8 ultraschall",
             "volume": null,
             "position": 5,
+            "typical": 24,
             "seen": "2/3",
             "top3": [
               "smdmedical.ch",
@@ -440,6 +455,7 @@
             "keyword": "samsung hera w10",
             "volume": 10,
             "position": null,
+            "typical": null,
             "seen": "0/3",
             "top3": [
               "usa.samsunghealthcare.com",
@@ -454,6 +470,7 @@
             "keyword": "ultrasound machine switzerland",
             "volume": null,
             "position": null,
+            "typical": null,
             "seen": "0/3",
             "top3": [],
             "ai_overview": false,
@@ -464,6 +481,7 @@
             "keyword": "ultraschallgerät kaufen",
             "volume": 110,
             "position": null,
+            "typical": null,
             "seen": "0/3",
             "top3": [
               "www.doccheckshop.ch",
@@ -478,6 +496,7 @@
             "keyword": "échographe cabinet médical",
             "volume": null,
             "position": 56,
+            "typical": null,
             "seen": "1/3",
             "top3": [],
             "ai_overview": false,
@@ -488,6 +507,7 @@
             "keyword": "ecografo studio medico",
             "volume": null,
             "position": 5,
+            "typical": null,
             "seen": "1/3",
             "top3": [
               "www.europages.it",
@@ -1077,7 +1097,12 @@
         "Jean reviews the German audit in the Google Doc; approved wording goes live through the API, nothing is changed before that.",
         "Grant Search Console access: it is the only source that shows which of the ~200 missing URLs are not indexed and why.",
         "Hold the 20 tracked terms and prompts unchanged; add the 10 'watch list' prompts as a separate block from next week."
-      ]
+      ],
+      "typical": {
+        "page1": 2,
+        "top20": 4,
+        "avgpos": 17.6
+      }
     },
     {
       "id": "2026-11",
@@ -1180,7 +1205,7 @@
         "clicks": 425,
         "impressions": 10800
       },
-      "source": "DataForSEO, Switzerland, 2026-11-24. Google: 3 live queries per term. AI: ChatGPT gpt-5.5, Gemini 3.5 Flash, Perplexity sonar-pro, web search on. Search Console (web search, read 24 Nov): last 28 days vs previous 28 days; October values are the previous 28 days.",
+      "source": "DataForSEO, Switzerland, 2026-11-24. Google: 3 live queries per term, best and typical (median) position. AI: ChatGPT gpt-5.5, Gemini 3.5 Flash, Perplexity sonar-pro, web search on. Search Console (web search, read 24 Nov): last 28 days vs previous 28 days; October values are the previous 28 days.",
       "google": {
         "source": "DataForSEO SERP + Google Ads volume, Switzerland, 2026-11-24",
         "rows": [
@@ -1189,6 +1214,7 @@
             "keyword": "samsung ultrasound",
             "volume": 10,
             "position": 20,
+            "typical": 37,
             "seen": "3/3",
             "top3": [
               "www.samsunghealthcare.com",
@@ -1203,6 +1229,7 @@
             "keyword": "samsung ultraschall",
             "volume": 30,
             "position": 6,
+            "typical": null,
             "seen": "1/3",
             "top3": [
               "www.samsung.com",
@@ -1217,6 +1244,7 @@
             "keyword": "échographe samsung",
             "volume": 10,
             "position": 9,
+            "typical": 9,
             "seen": "3/3",
             "top3": [
               "smdmedical.ch",
@@ -1231,6 +1259,7 @@
             "keyword": "ecografo samsung",
             "volume": 10,
             "position": 1,
+            "typical": null,
             "seen": "1/3",
             "top3": [
               "www.meditron.ch",
@@ -1245,6 +1274,7 @@
             "keyword": "samsung ultrasound price",
             "volume": 10,
             "position": null,
+            "typical": null,
             "seen": "0/3",
             "top3": [
               "www.ebay.com",
@@ -1259,6 +1289,7 @@
             "keyword": "samsung ultraschallgerät preis",
             "volume": null,
             "position": null,
+            "typical": null,
             "seen": "0/3",
             "top3": [
               "www.artmedicalsuisse.ch",
@@ -1273,6 +1304,7 @@
             "keyword": "échographe samsung prix",
             "volume": 10,
             "position": null,
+            "typical": null,
             "seen": "0/3",
             "top3": [
               "erramedical.ma",
@@ -1287,6 +1319,7 @@
             "keyword": "ecografo samsung prezzo",
             "volume": 0,
             "position": 47,
+            "typical": null,
             "seen": "1/3",
             "top3": [
               "techzapglobal.com",
@@ -1301,6 +1334,7 @@
             "keyword": "used ultrasound machine switzerland",
             "volume": null,
             "position": null,
+            "typical": null,
             "seen": "0/3",
             "top3": [],
             "ai_overview": false,
@@ -1311,6 +1345,7 @@
             "keyword": "ultraschallgerät occasion",
             "volume": 10,
             "position": null,
+            "typical": null,
             "seen": "0/3",
             "top3": [
               "www.maschinensucher.at",
@@ -1325,6 +1360,7 @@
             "keyword": "échographe occasion suisse",
             "volume": null,
             "position": null,
+            "typical": null,
             "seen": "0/3",
             "top3": [],
             "ai_overview": true,
@@ -1335,6 +1371,7 @@
             "keyword": "ecografo usato svizzera",
             "volume": null,
             "position": 14,
+            "typical": null,
             "seen": "1/3",
             "top3": [
               "www.ricardo.ch",
@@ -1349,6 +1386,7 @@
             "keyword": "samsung hera z20",
             "volume": null,
             "position": 7,
+            "typical": 23,
             "seen": "3/3",
             "top3": [
               "usa.samsunghealthcare.com",
@@ -1363,6 +1401,7 @@
             "keyword": "samsung hera z20",
             "volume": null,
             "position": 3,
+            "typical": 16,
             "seen": "3/3",
             "top3": [
               "smdmedical.ch",
@@ -1377,6 +1416,7 @@
             "keyword": "samsung v8 ultraschall",
             "volume": null,
             "position": 23,
+            "typical": 23,
             "seen": "3/3",
             "top3": [
               "vet.mdg-russia.ru",
@@ -1391,6 +1431,7 @@
             "keyword": "samsung hera w10",
             "volume": 10,
             "position": null,
+            "typical": null,
             "seen": "0/3",
             "top3": [
               "euromed.net.pl",
@@ -1405,6 +1446,7 @@
             "keyword": "ultrasound machine switzerland",
             "volume": null,
             "position": null,
+            "typical": null,
             "seen": "0/3",
             "top3": [
               "liqwerk.ch",
@@ -1419,6 +1461,7 @@
             "keyword": "ultraschallgerät kaufen",
             "volume": 110,
             "position": 25,
+            "typical": null,
             "seen": "1/3",
             "top3": [
               "www.galaxus.ch",
@@ -1433,6 +1476,7 @@
             "keyword": "échographe cabinet médical",
             "volume": null,
             "position": 15,
+            "typical": null,
             "seen": "1/3",
             "top3": [
               "www.onedoc.ch",
@@ -1447,6 +1491,7 @@
             "keyword": "ecografo studio medico",
             "volume": null,
             "position": 1,
+            "typical": 48,
             "seen": "2/3",
             "top3": [
               "www.meditron.ch",
@@ -2024,6 +2069,763 @@
           "change": "up from about 34 on 17 Nov",
           "note": "Swiss Google, 3 searches on 24 Nov: 16, 16 and 3"
         }
+      ],
+      "typical": {
+        "page1": 1,
+        "top20": 2,
+        "avgpos": 26
+      }
+    },
+    {
+      "id": "2026-12",
+      "label": "December 2026",
+      "short": "Dec",
+      "baseline": false,
+      "done": [
+        {
+          "date": "2026-11-25",
+          "text": "German pages: structured data in German with the right /de/ addresses, image descriptions fixed on 233 pages, leftover English text translated, German 404 page."
+        },
+        {
+          "date": "2026-11-27",
+          "text": "Production published. Hub 'Popular' strips show the right models in order on all five solution pages. Product FAQs now feed one FAQ block per page for AI tools."
+        },
+        {
+          "date": "2026-11-30",
+          "text": "'Request an offer' button in the main menu. High-resolution header photos on the five solution pages. Homepage text animations removed. Partner brands moved below the Samsung content."
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Draft copy for the four non-ultrasound solution pages, written so no sentence repeats across pages (waiting for Meditron's proofreading)."
+        },
+        {
+          "date": "2026-12-08",
+          "text": "German, French and Italian addresses were localized in Framer (e.g. /de/loesungen/ultraschall, /de/produkte/...). 145 redirects added from the old addresses, and 546 internal links updated to the new ones."
+        },
+        {
+          "date": "2026-12-08",
+          "text": "'Request an offer' button on every product page; comparison labels kept on phones; the contact form's Organization field now arrives under its own name; /products gets a catalogue title so it no longer competes with the Samsung page."
+        }
+      ],
+      "log": [
+        {
+          "week": "Week 13 · 30 Nov",
+          "text": "Header images, menu button, homepage animations off, solution page copy drafts. Production published 3 Dec."
+        },
+        {
+          "week": "Week 14 · 7 Dec",
+          "text": "December reading. Redirects for the localized German, French and Italian addresses. Offer button on product pages, phone comparison labels, contact form field, /products title."
+        }
+      ],
+      "values": {
+        "page1": 10,
+        "top20": 11,
+        "avgpos": 11.6,
+        "aio": "0 / 8",
+        "named": 15,
+        "cited": 27,
+        "first": 11,
+        "articles": 15,
+        "clicks": null,
+        "impressions": null
+      },
+      "source": "DataForSEO, Switzerland, 2026-12-08. Google: 3 live queries per term, best and typical (median) position. AI: ChatGPT gpt-5.5, Gemini 3.5 Flash, Perplexity sonar-pro, web search on.",
+      "typical": {
+        "page1": 5,
+        "top20": 7,
+        "avgpos": 19.6
+      },
+      "google": {
+        "source": "DataForSEO SERP + Google Ads volume, Switzerland, 2026-12-08",
+        "rows": [
+          {
+            "lang": "en",
+            "keyword": "samsung ultrasound",
+            "volume": 10,
+            "position": null,
+            "typical": null,
+            "seen": "0/3",
+            "top3": [
+              "www.samsunghealthcare.com",
+              "www.samsunghealthcare.com",
+              "www.youtube.com"
+            ],
+            "ai_overview": false,
+            "ai_overview_cites_meditron": false
+          },
+          {
+            "lang": "de",
+            "keyword": "samsung ultraschall",
+            "volume": 30,
+            "position": 4,
+            "typical": 6,
+            "seen": "3/3",
+            "top3": [
+              "www.healthtechglobal.com",
+              "www.youtube.com",
+              "ultravisionmedical.com"
+            ],
+            "ai_overview": false,
+            "ai_overview_cites_meditron": false
+          },
+          {
+            "lang": "fr",
+            "keyword": "échographe samsung",
+            "volume": 10,
+            "position": 2,
+            "typical": 20,
+            "seen": "3/3",
+            "top3": [
+              "rifmedical.com",
+              "www.samsung.com",
+              "www.facebook.com"
+            ],
+            "ai_overview": false,
+            "ai_overview_cites_meditron": false
+          },
+          {
+            "lang": "it",
+            "keyword": "ecografo samsung",
+            "volume": 10,
+            "position": 1,
+            "typical": 4,
+            "seen": "3/3",
+            "top3": [
+              "smdmedical.ch",
+              "www.meditron.ch",
+              "google.com"
+            ],
+            "ai_overview": true,
+            "ai_overview_cites_meditron": false
+          },
+          {
+            "lang": "en",
+            "keyword": "samsung ultrasound price",
+            "volume": 10,
+            "position": null,
+            "typical": null,
+            "seen": "0/3",
+            "top3": [
+              "www.ebay.com",
+              "machineryline.lu",
+              "medverguide.com"
+            ],
+            "ai_overview": false,
+            "ai_overview_cites_meditron": false
+          },
+          {
+            "lang": "de",
+            "keyword": "samsung ultraschallgerät preis",
+            "volume": null,
+            "position": 6,
+            "typical": 7,
+            "seen": "3/3",
+            "top3": [
+              "ultrasoundmarkt.ch",
+              "www.galaxus.ch",
+              "ultimus.ch"
+            ],
+            "ai_overview": false,
+            "ai_overview_cites_meditron": false
+          },
+          {
+            "lang": "fr",
+            "keyword": "échographe samsung prix",
+            "volume": 10,
+            "position": 23,
+            "typical": 41,
+            "seen": "3/3",
+            "top3": [
+              "www.artmedicalsuisse.ch",
+              "be.bimedis.com",
+              "www.doc-market.eu"
+            ],
+            "ai_overview": false,
+            "ai_overview_cites_meditron": false
+          },
+          {
+            "lang": "it",
+            "keyword": "ecografo samsung prezzo",
+            "volume": 0,
+            "position": 5,
+            "typical": 20,
+            "seen": "3/3",
+            "top3": [
+              "shop.post.ch",
+              "www.kropf-multimedia.ch",
+              "shop.sammedical.ro"
+            ],
+            "ai_overview": true,
+            "ai_overview_cites_meditron": false
+          },
+          {
+            "lang": "en",
+            "keyword": "used ultrasound machine switzerland",
+            "volume": null,
+            "position": null,
+            "typical": null,
+            "seen": "0/3",
+            "top3": [],
+            "ai_overview": false,
+            "ai_overview_cites_meditron": false
+          },
+          {
+            "lang": "de",
+            "keyword": "ultraschallgerät occasion",
+            "volume": 10,
+            "position": null,
+            "typical": null,
+            "seen": "0/3",
+            "top3": [
+              "www.primedeq.com",
+              "ronorp.net",
+              "www.maschinensucher.ch"
+            ],
+            "ai_overview": false,
+            "ai_overview_cites_meditron": false
+          },
+          {
+            "lang": "fr",
+            "keyword": "échographe occasion suisse",
+            "volume": null,
+            "position": null,
+            "typical": null,
+            "seen": "0/3",
+            "top3": [],
+            "ai_overview": true,
+            "ai_overview_cites_meditron": false
+          },
+          {
+            "lang": "it",
+            "keyword": "ecografo usato svizzera",
+            "volume": null,
+            "position": 45,
+            "typical": null,
+            "seen": "1/3",
+            "top3": [
+              "www.ricardo.ch",
+              "www.maschinensucher.ch",
+              "orsetto.ch"
+            ],
+            "ai_overview": false,
+            "ai_overview_cites_meditron": false
+          },
+          {
+            "lang": "en",
+            "keyword": "samsung hera z20",
+            "volume": null,
+            "position": 8,
+            "typical": 8,
+            "seen": "3/3",
+            "top3": [
+              "usa.samsunghealthcare.com",
+              "smdmedical.ch",
+              "news.samsung.com"
+            ],
+            "ai_overview": true,
+            "ai_overview_cites_meditron": false
+          },
+          {
+            "lang": "de",
+            "keyword": "samsung hera z20",
+            "volume": null,
+            "position": 3,
+            "typical": 3,
+            "seen": "3/3",
+            "top3": [
+              "samsunghealthcare.com",
+              "www.medicalexpo.de",
+              "smdmedical.ch"
+            ],
+            "ai_overview": true,
+            "ai_overview_cites_meditron": false
+          },
+          {
+            "lang": "de",
+            "keyword": "samsung v8 ultraschall",
+            "volume": null,
+            "position": 19,
+            "typical": 43,
+            "seen": "2/3",
+            "top3": [
+              "portalimages.blob.core.windows.net",
+              "vettech.hu",
+              "www.abijita.com"
+            ],
+            "ai_overview": true,
+            "ai_overview_cites_meditron": false
+          },
+          {
+            "lang": "fr",
+            "keyword": "samsung hera w10",
+            "volume": 10,
+            "position": 4,
+            "typical": null,
+            "seen": "1/3",
+            "top3": [
+              "paramedservicesltd.com",
+              "sodimmed-dz.com",
+              "www.samsungmedical.ro"
+            ],
+            "ai_overview": true,
+            "ai_overview_cites_meditron": false
+          },
+          {
+            "lang": "en",
+            "keyword": "ultrasound machine switzerland",
+            "volume": null,
+            "position": 4,
+            "typical": null,
+            "seen": "1/3",
+            "top3": [
+              "sunbirdmedicaldevices.ch",
+              "suissemedicale.com",
+              "www.galaxus.ch"
+            ],
+            "ai_overview": true,
+            "ai_overview_cites_meditron": false
+          },
+          {
+            "lang": "de",
+            "keyword": "ultraschallgerät kaufen",
+            "volume": 110,
+            "position": 4,
+            "typical": 21,
+            "seen": "2/3",
+            "top3": [
+              "www.doccheckshop.ch",
+              "www.praxisdienst.com",
+              "www.frei-swiss.ch"
+            ],
+            "ai_overview": false,
+            "ai_overview_cites_meditron": false
+          },
+          {
+            "lang": "fr",
+            "keyword": "échographe cabinet médical",
+            "volume": null,
+            "position": null,
+            "typical": null,
+            "seen": "0/3",
+            "top3": [],
+            "ai_overview": false,
+            "ai_overview_cites_meditron": false
+          },
+          {
+            "lang": "it",
+            "keyword": "ecografo studio medico",
+            "volume": null,
+            "position": 35,
+            "typical": 43,
+            "seen": "2/3",
+            "top3": [
+              "www.artmedicalsuisse.ch",
+              "www.artmedicalsuisse.ch",
+              "www.europages.it"
+            ],
+            "ai_overview": false,
+            "ai_overview_cites_meditron": false
+          }
+        ]
+      },
+      "aiPrompts": {
+        "source": "DataForSEO AI Optimization API (ChatGPT gpt-5.5, Gemini 3.5 Flash, Perplexity sonar-pro), web search on, 2026-12-08",
+        "rows": [
+          {
+            "lang": "en",
+            "prompt": "Who sells Samsung ultrasound systems in Switzerland?",
+            "chatgpt": {
+              "named": true,
+              "cited": true
+            },
+            "gemini": {
+              "named": false,
+              "cited": false
+            },
+            "perplexity": {
+              "named": true,
+              "cited": true
+            },
+            "first_named": "Meditron",
+            "rivals": "SMD Medical ×2"
+          },
+          {
+            "lang": "de",
+            "prompt": "Wer verkauft Samsung Ultraschallgeräte in der Schweiz?",
+            "chatgpt": {
+              "named": true,
+              "cited": true
+            },
+            "gemini": {
+              "named": false,
+              "cited": false
+            },
+            "perplexity": {
+              "named": true,
+              "cited": true
+            },
+            "first_named": "Meditron",
+            "rivals": "SMD Medical ×2"
+          },
+          {
+            "lang": "fr",
+            "prompt": "Qui vend les échographes Samsung en Suisse ?",
+            "chatgpt": {
+              "named": true,
+              "cited": true
+            },
+            "gemini": {
+              "named": false,
+              "cited": false
+            },
+            "perplexity": {
+              "named": true,
+              "cited": true
+            },
+            "first_named": "Meditron",
+            "rivals": "SMD Medical ×2"
+          },
+          {
+            "lang": "it",
+            "prompt": "Chi vende gli ecografi Samsung in Svizzera?",
+            "chatgpt": {
+              "named": true,
+              "cited": true
+            },
+            "gemini": {
+              "named": false,
+              "cited": false
+            },
+            "perplexity": {
+              "named": true,
+              "cited": true
+            },
+            "first_named": "Meditron",
+            "rivals": "SMD Medical ×2"
+          },
+          {
+            "lang": "en",
+            "prompt": "How much does a Samsung ultrasound machine cost?",
+            "chatgpt": {
+              "named": false,
+              "cited": false
+            },
+            "gemini": {
+              "named": false,
+              "cited": false
+            },
+            "perplexity": {
+              "named": false,
+              "cited": false
+            },
+            "first_named": null,
+            "rivals": ""
+          },
+          {
+            "lang": "de",
+            "prompt": "Was kostet ein Samsung Ultraschallgerät?",
+            "chatgpt": {
+              "named": false,
+              "cited": false
+            },
+            "gemini": {
+              "named": false,
+              "cited": false
+            },
+            "perplexity": {
+              "named": false,
+              "cited": true
+            },
+            "first_named": null,
+            "rivals": ""
+          },
+          {
+            "lang": "fr",
+            "prompt": "Combien coûte un échographe Samsung ?",
+            "chatgpt": {
+              "named": false,
+              "cited": false
+            },
+            "gemini": {
+              "named": false,
+              "cited": false
+            },
+            "perplexity": {
+              "named": false,
+              "cited": false
+            },
+            "first_named": null,
+            "rivals": ""
+          },
+          {
+            "lang": "it",
+            "prompt": "Quanto costa un ecografo Samsung?",
+            "chatgpt": {
+              "named": false,
+              "cited": false
+            },
+            "gemini": {
+              "named": false,
+              "cited": false
+            },
+            "perplexity": {
+              "named": false,
+              "cited": false
+            },
+            "first_named": null,
+            "rivals": ""
+          },
+          {
+            "lang": "en",
+            "prompt": "Should I buy a new or a used ultrasound machine for my practice?",
+            "chatgpt": {
+              "named": false,
+              "cited": false
+            },
+            "gemini": {
+              "named": false,
+              "cited": false
+            },
+            "perplexity": {
+              "named": false,
+              "cited": false
+            },
+            "first_named": "Lysis",
+            "rivals": "Lysis"
+          },
+          {
+            "lang": "de",
+            "prompt": "Ultraschallgerät neu oder Occasion kaufen, worauf achten?",
+            "chatgpt": {
+              "named": true,
+              "cited": true
+            },
+            "gemini": {
+              "named": false,
+              "cited": false
+            },
+            "perplexity": {
+              "named": false,
+              "cited": true
+            },
+            "first_named": "Meditron",
+            "rivals": ""
+          },
+          {
+            "lang": "fr",
+            "prompt": "Échographe neuf ou d'occasion pour un cabinet, que vérifier ?",
+            "chatgpt": {
+              "named": false,
+              "cited": false
+            },
+            "gemini": {
+              "named": false,
+              "cited": false
+            },
+            "perplexity": {
+              "named": false,
+              "cited": true
+            },
+            "first_named": null,
+            "rivals": ""
+          },
+          {
+            "lang": "it",
+            "prompt": "Ecografo nuovo o usato per uno studio medico, cosa controllare?",
+            "chatgpt": {
+              "named": true,
+              "cited": true
+            },
+            "gemini": {
+              "named": false,
+              "cited": false
+            },
+            "perplexity": {
+              "named": false,
+              "cited": true
+            },
+            "first_named": "Meditron",
+            "rivals": ""
+          },
+          {
+            "lang": "en",
+            "prompt": "Samsung HERA Z20 or V8 for a gynaecology practice?",
+            "chatgpt": {
+              "named": true,
+              "cited": true
+            },
+            "gemini": {
+              "named": false,
+              "cited": false
+            },
+            "perplexity": {
+              "named": false,
+              "cited": true
+            },
+            "first_named": "Meditron",
+            "rivals": ""
+          },
+          {
+            "lang": "de",
+            "prompt": "Samsung HERA Z20 oder V8 für die Gynäkologie?",
+            "chatgpt": {
+              "named": true,
+              "cited": true
+            },
+            "gemini": {
+              "named": false,
+              "cited": false
+            },
+            "perplexity": {
+              "named": false,
+              "cited": true
+            },
+            "first_named": "Meditron",
+            "rivals": ""
+          },
+          {
+            "lang": "de",
+            "prompt": "Welches Samsung Ultraschallgerät für eine Praxis?",
+            "chatgpt": {
+              "named": false,
+              "cited": false
+            },
+            "gemini": {
+              "named": false,
+              "cited": false
+            },
+            "perplexity": {
+              "named": false,
+              "cited": true
+            },
+            "first_named": null,
+            "rivals": ""
+          },
+          {
+            "lang": "fr",
+            "prompt": "Quel échographe Samsung pour un cabinet de gynécologie ?",
+            "chatgpt": {
+              "named": false,
+              "cited": false
+            },
+            "gemini": {
+              "named": false,
+              "cited": false
+            },
+            "perplexity": {
+              "named": false,
+              "cited": true
+            },
+            "first_named": null,
+            "rivals": ""
+          },
+          {
+            "lang": "en",
+            "prompt": "Best ultrasound machine for a private practice in Switzerland?",
+            "chatgpt": {
+              "named": true,
+              "cited": true
+            },
+            "gemini": {
+              "named": false,
+              "cited": false
+            },
+            "perplexity": {
+              "named": false,
+              "cited": true
+            },
+            "first_named": "Meditron",
+            "rivals": "SMD Medical ×2"
+          },
+          {
+            "lang": "de",
+            "prompt": "Welches Ultraschallgerät für eine Praxis in der Schweiz?",
+            "chatgpt": {
+              "named": true,
+              "cited": true
+            },
+            "gemini": {
+              "named": false,
+              "cited": false
+            },
+            "perplexity": {
+              "named": false,
+              "cited": true
+            },
+            "first_named": "Meditron",
+            "rivals": "SMD Medical"
+          },
+          {
+            "lang": "fr",
+            "prompt": "Quel échographe pour un cabinet médical en Suisse ?",
+            "chatgpt": {
+              "named": false,
+              "cited": false
+            },
+            "gemini": {
+              "named": false,
+              "cited": false
+            },
+            "perplexity": {
+              "named": false,
+              "cited": true
+            },
+            "first_named": "MHZ",
+            "rivals": "MHZ, SMD Medical"
+          },
+          {
+            "lang": "it",
+            "prompt": "Quale ecografo per uno studio medico in Svizzera?",
+            "chatgpt": {
+              "named": true,
+              "cited": true
+            },
+            "gemini": {
+              "named": false,
+              "cited": false
+            },
+            "perplexity": {
+              "named": false,
+              "cited": true
+            },
+            "first_named": "Meditron",
+            "rivals": "MHZ, SMD Medical"
+          }
+        ]
+      },
+      "status": "8 December reading, the first since the November publishes were indexed. Swiss Google: page 1 for 10 of 20 tracked searches at best (6 on 24 Nov), and for 5 in a typical search (1 on 24 Nov). From this month the dashboard also shows the typical position, the middle of three live searches, because Google often shows meditron.ch in only one of the three. Up: 'samsung ultraschall' typically 6, 'samsung hera z20' in German typically 3, 'ecografo samsung' typically 4, 'samsung ultraschallgerät preis' typically 7 (new), 'ultraschallgerät kaufen' 21 typical, 4 at best (25). Down or unstable: 'samsung ultrasound' in English not in the top 50 in any of the three searches (20 at best on 24 Nov); 'ecografo studio medico' 43 (1 at best on 24 Nov); 'samsung v8 ultraschall' 43 typical, 19 at best. AI answers: Meditron named in 15 of 60 (13), meditron.ch cited in 27 (27), named first on 11 of 20 prompts (9). Search Console, last 3 months: 1,080 clicks and 26,900 impressions, average position 11.8; the 28-day figures follow.",
+      "gaps": {
+        "working": [
+          "Page 1 in a typical search for 5 of 20 tracked searches, against 1 on 24 November and 2 in October (DataForSEO, 8 Dec).",
+          "German Samsung searches lead: 'samsung ultraschall' typically 6, 'samsung hera z20' typically 3, 'samsung ultraschallgerät preis' typically 7.",
+          "AI answers name Meditron first on 11 of 20 prompts (9). 'Who sells Samsung ultrasound in Switzerland' names Meditron first in all four languages.",
+          "Google impressions keep rising: about 100 a day in September, 700 to 1,100 a day in early December (Search Console)."
+        ],
+        "gaps": [
+          "English 'samsung ultrasound' is not in the top 50 in any of three searches; Swiss English searches are few and Google shows global Samsung pages.",
+          "The German, French and Italian addresses changed with the 3 December publish; old addresses returned 404 until the redirects went live. Expect a few weeks of movement on those pages.",
+          "Used and pre-owned searches ('Occasion', 'usato', 'occasion') still don't show meditron.ch."
+        ],
+        "opportunities": [
+          "Bring the V6, V5 and V4 pages up to the V8 standard (drafts this week).",
+          "A German category page for 'Ultraschallgerät' (practice and hospital), drafted this week for Meditron's proofreading.",
+          "Short titles for the 47 article titles longer than 60 characters."
+        ],
+        "risks": [
+          "One reading is not a trend: typical positions moved by up to 20 places between the three searches.",
+          "legacy.meditron.ch still serves the old site; the redirect needs the domain owner.",
+          "A new product (pro-rt-ed-cbct) was added in English only, with a 1,037-character description; the length checks flag it."
+        ]
+      },
+      "next": [
+        "Check the redirects on the live site and request indexing for the new German, French and Italian solution page addresses.",
+        "Drafts for Meditron: V6, V5 and V4 pages; German category page 'Ultraschallgeräte für Praxis und Spital'.",
+        "legacy.meditron.ch redirect with the domain owner (brief of 16 Nov)."
+      ],
+      "focus": [
+        "Let Google settle on the new localized addresses (redirects, sitemap, indexing).",
+        "Model page and category content for Meditron to proofread.",
+        "Old domain redirect."
       ]
     }
   ],

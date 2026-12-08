@@ -1,0 +1,472 @@
+{
+ "source": "DataForSEO SERP + Google Ads volume, Switzerland",
+ "date": "2026-12-08",
+ "results": [
+  {
+   "group": "A core",
+   "lang": "en",
+   "keyword": "samsung ultrasound",
+   "prompt": "Who sells Samsung ultrasound systems in Switzerland?",
+   "date": "2026-12-08",
+   "volume": 10,
+   "position": null,
+   "positions_seen": [
+    null,
+    null,
+    null
+   ],
+   "url": null,
+   "top3": [
+    "www.samsunghealthcare.com",
+    "www.samsunghealthcare.com",
+    "www.youtube.com"
+   ],
+   "ai_overview": false,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": []
+  },
+  {
+   "group": "A core",
+   "lang": "de",
+   "keyword": "samsung ultraschall",
+   "prompt": "Wer verkauft Samsung Ultraschallgeräte in der Schweiz?",
+   "date": "2026-12-08",
+   "volume": 30,
+   "position": 6,
+   "positions_seen": [
+    6,
+    6,
+    4
+   ],
+   "url": "https://www.meditron.ch › ... › SAMSUNG V7",
+   "top3": [
+    "www.healthtechglobal.com",
+    "www.youtube.com",
+    "ultravisionmedical.com"
+   ],
+   "ai_overview": false,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": []
+  },
+  {
+   "group": "A core",
+   "lang": "fr",
+   "keyword": "échographe samsung",
+   "prompt": "Qui vend les échographes Samsung en Suisse ?",
+   "date": "2026-12-08",
+   "volume": 10,
+   "position": 20,
+   "positions_seen": [
+    20,
+    2,
+    21
+   ],
+   "url": "https://www.meditron.ch › actualites › plus-de-1000-sys...",
+   "top3": [
+    "rifmedical.com",
+    "www.samsung.com",
+    "www.facebook.com"
+   ],
+   "ai_overview": false,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": []
+  },
+  {
+   "group": "A core",
+   "lang": "it",
+   "keyword": "ecografo samsung",
+   "prompt": "Chi vende gli ecografi Samsung in Svizzera?",
+   "date": "2026-12-08",
+   "volume": 10,
+   "position": 4,
+   "positions_seen": [
+    4,
+    6,
+    1
+   ],
+   "url": "https://www.meditron.ch › news-ed-eventi › sonde-eco...",
+   "top3": [
+    "smdmedical.ch",
+    "www.meditron.ch",
+    "google.com"
+   ],
+   "ai_overview": true,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": [
+    "google.com"
+   ]
+  },
+  {
+   "group": "B buying",
+   "lang": "en",
+   "keyword": "samsung ultrasound price",
+   "prompt": "How much does a Samsung ultrasound machine cost?",
+   "date": "2026-12-08",
+   "volume": 10,
+   "position": null,
+   "positions_seen": [
+    null,
+    null,
+    null
+   ],
+   "url": null,
+   "top3": [
+    "www.ebay.com",
+    "machineryline.lu",
+    "medverguide.com"
+   ],
+   "ai_overview": false,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": []
+  },
+  {
+   "group": "B buying",
+   "lang": "de",
+   "keyword": "samsung ultraschallgerät preis",
+   "prompt": "Was kostet ein Samsung Ultraschallgerät?",
+   "date": "2026-12-08",
+   "volume": null,
+   "position": 7,
+   "positions_seen": [
+    12,
+    7,
+    6
+   ],
+   "url": "https://www.meditron.ch › aktuelles › ultraschallgeraet-...",
+   "top3": [
+    "ultrasoundmarkt.ch",
+    "www.galaxus.ch",
+    "ultimus.ch"
+   ],
+   "ai_overview": false,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": []
+  },
+  {
+   "group": "B buying",
+   "lang": "fr",
+   "keyword": "échographe samsung prix",
+   "prompt": "Combien coûte un échographe Samsung ?",
+   "date": "2026-12-08",
+   "volume": 10,
+   "position": 41,
+   "positions_seen": [
+    23,
+    41,
+    46
+   ],
+   "url": "https://www.meditron.ch › Accueil › Solutions",
+   "top3": [
+    "www.artmedicalsuisse.ch",
+    "be.bimedis.com",
+    "www.doc-market.eu"
+   ],
+   "ai_overview": false,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": []
+  },
+  {
+   "group": "B buying",
+   "lang": "it",
+   "keyword": "ecografo samsung prezzo",
+   "prompt": "Quanto costa un ecografo Samsung?",
+   "date": "2026-12-08",
+   "volume": 0,
+   "position": 20,
+   "positions_seen": [
+    20,
+    28,
+    5
+   ],
+   "url": "https://www.meditron.ch › ... › Samsung EA2-11AR",
+   "top3": [
+    "shop.post.ch",
+    "www.kropf-multimedia.ch",
+    "shop.sammedical.ro"
+   ],
+   "ai_overview": true,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": [
+    "google.com",
+    "www.google.com"
+   ]
+  },
+  {
+   "group": "B buying",
+   "lang": "en",
+   "keyword": "used ultrasound machine switzerland",
+   "prompt": "Should I buy a new or a used ultrasound machine for my practice?",
+   "date": "2026-12-08",
+   "volume": null,
+   "position": null,
+   "positions_seen": [
+    null,
+    null,
+    null
+   ],
+   "url": null,
+   "top3": [],
+   "ai_overview": false,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": []
+  },
+  {
+   "group": "B buying",
+   "lang": "de",
+   "keyword": "ultraschallgerät occasion",
+   "prompt": "Ultraschallgerät neu oder Occasion kaufen, worauf achten?",
+   "date": "2026-12-08",
+   "volume": 10,
+   "position": null,
+   "positions_seen": [
+    null,
+    null,
+    null
+   ],
+   "url": null,
+   "top3": [
+    "www.primedeq.com",
+    "ronorp.net",
+    "www.maschinensucher.ch"
+   ],
+   "ai_overview": false,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": []
+  },
+  {
+   "group": "B buying",
+   "lang": "fr",
+   "keyword": "échographe occasion suisse",
+   "prompt": "Échographe neuf ou d'occasion pour un cabinet, que vérifier ?",
+   "date": "2026-12-08",
+   "volume": null,
+   "position": null,
+   "positions_seen": [
+    null,
+    null,
+    null
+   ],
+   "url": null,
+   "top3": [],
+   "ai_overview": true,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": [
+    "google.com"
+   ]
+  },
+  {
+   "group": "B buying",
+   "lang": "it",
+   "keyword": "ecografo usato svizzera",
+   "prompt": "Ecografo nuovo o usato per uno studio medico, cosa controllare?",
+   "date": "2026-12-08",
+   "volume": null,
+   "position": null,
+   "positions_seen": [
+    null,
+    null,
+    45
+   ],
+   "url": "https://www.meditron.ch › ... › Prodotti › SAMSUNG V5",
+   "top3": [
+    "www.ricardo.ch",
+    "www.maschinensucher.ch",
+    "orsetto.ch"
+   ],
+   "ai_overview": false,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": []
+  },
+  {
+   "group": "C models",
+   "lang": "en",
+   "keyword": "samsung hera z20",
+   "prompt": "Samsung HERA Z20 or V8 for a gynaecology practice?",
+   "date": "2026-12-08",
+   "volume": null,
+   "position": 8,
+   "positions_seen": [
+    8,
+    10,
+    8
+   ],
+   "url": "https://www.meditron.ch › News & Events",
+   "top3": [
+    "usa.samsunghealthcare.com",
+    "smdmedical.ch",
+    "news.samsung.com"
+   ],
+   "ai_overview": true,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": [
+    "google.com"
+   ]
+  },
+  {
+   "group": "C models",
+   "lang": "de",
+   "keyword": "samsung hera z20",
+   "prompt": "Samsung HERA Z20 oder V8 für die Gynäkologie?",
+   "date": "2026-12-08",
+   "volume": null,
+   "position": 3,
+   "positions_seen": [
+    10,
+    3,
+    3
+   ],
+   "url": "https://www.meditron.ch › ... › SAMSUNG R20",
+   "top3": [
+    "samsunghealthcare.com",
+    "www.medicalexpo.de",
+    "smdmedical.ch"
+   ],
+   "ai_overview": true,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": [
+    "google.com"
+   ]
+  },
+  {
+   "group": "C models",
+   "lang": "de",
+   "keyword": "samsung v8 ultraschall",
+   "prompt": "Welches Samsung Ultraschallgerät für eine Praxis?",
+   "date": "2026-12-08",
+   "volume": null,
+   "position": 43,
+   "positions_seen": [
+    43,
+    null,
+    19
+   ],
+   "url": "https://www.meditron.ch › sams...",
+   "top3": [
+    "portalimages.blob.core.windows.net",
+    "vettech.hu",
+    "www.abijita.com"
+   ],
+   "ai_overview": true,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": [
+    "google.com"
+   ]
+  },
+  {
+   "group": "C models",
+   "lang": "fr",
+   "keyword": "samsung hera w10",
+   "prompt": "Quel échographe Samsung pour un cabinet de gynécologie ?",
+   "date": "2026-12-08",
+   "volume": 10,
+   "position": null,
+   "positions_seen": [
+    null,
+    null,
+    4
+   ],
+   "url": "https://www.meditron.ch › actualites",
+   "top3": [
+    "paramedservicesltd.com",
+    "sodimmed-dz.com",
+    "www.samsungmedical.ro"
+   ],
+   "ai_overview": true,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": [
+    "google.com",
+    "www.google.com"
+   ]
+  },
+  {
+   "group": "D no brand",
+   "lang": "en",
+   "keyword": "ultrasound machine switzerland",
+   "prompt": "Best ultrasound machine for a private practice in Switzerland?",
+   "date": "2026-12-08",
+   "volume": null,
+   "position": null,
+   "positions_seen": [
+    null,
+    null,
+    4
+   ],
+   "url": "https://www.meditron.ch › products",
+   "top3": [
+    "sunbirdmedicaldevices.ch",
+    "suissemedicale.com",
+    "www.galaxus.ch"
+   ],
+   "ai_overview": true,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": [
+    "google.com"
+   ]
+  },
+  {
+   "group": "D no brand",
+   "lang": "de",
+   "keyword": "ultraschallgerät kaufen",
+   "prompt": "Welches Ultraschallgerät für eine Praxis in der Schweiz?",
+   "date": "2026-12-08",
+   "volume": 110,
+   "position": 21,
+   "positions_seen": [
+    null,
+    21,
+    4
+   ],
+   "url": "https://www.meditron.ch › news-events › ultraschallger...",
+   "top3": [
+    "www.doccheckshop.ch",
+    "www.praxisdienst.com",
+    "www.frei-swiss.ch"
+   ],
+   "ai_overview": false,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": []
+  },
+  {
+   "group": "D no brand",
+   "lang": "fr",
+   "keyword": "échographe cabinet médical",
+   "prompt": "Quel échographe pour un cabinet médical en Suisse ?",
+   "date": "2026-12-08",
+   "volume": null,
+   "position": null,
+   "positions_seen": [
+    null,
+    null,
+    null
+   ],
+   "url": null,
+   "top3": [],
+   "ai_overview": false,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": []
+  },
+  {
+   "group": "D no brand",
+   "lang": "it",
+   "keyword": "ecografo studio medico",
+   "prompt": "Quale ecografo per uno studio medico in Svizzera?",
+   "date": "2026-12-08",
+   "volume": null,
+   "position": 43,
+   "positions_seen": [
+    43,
+    null,
+    35
+   ],
+   "url": "https://www.meditron.ch › news-ed-eventi › acquistare-...",
+   "top3": [
+    "www.artmedicalsuisse.ch",
+    "www.artmedicalsuisse.ch",
+    "www.europages.it"
+   ],
+   "ai_overview": false,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": []
+  }
+ ]
+}
