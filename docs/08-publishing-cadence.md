@@ -27,7 +27,9 @@ Add an article number here to stop it publishing (e.g. `7 HOLD, Henri checking l
 - Search volumes for the model names are small in Switzerland (about 10 a month each, DataForSEO 8 Dec, `reports/data/keyword-ideas-2026-12-08.json`); the reachable volume is in buyer and speciality searches (ultraschallgerät 590, ultraschallgerät kaufen 110, dopplersonographie 110, medizinisches ultraschallgerät 70, ultraschall gynäkologie 70, elastographie leber 50, mammasonographie 40). Topics 19–28 aim there. Patient searches (e.g. "ultraschall beim frauenarzt") are left out: they bring patients, not buyers.
 - Speciality topics (20, 21, 22, 23, 24, 26) stay about the equipment: what the system needs and which Samsung model has it, facts only from Samsung's published material, no clinical claims. Recommended: Christelle reads these six before they go live (add HOLD if she wants to).
 - Ramp-up, gradual so quality holds: 3 a week until 13 Dec, 4 a week from 14 Dec (Mon, Tue, Thu, Fri), 5 a week from 4 Jan only if the check on 2 Jan is clean (new articles indexed in Search Console within two weeks, no two pages ranking for the same search, no ranking drop on the model pages).
-- Images: every article gets an in-context photo (Unsplash via Framer image search, 2400px, never used on another article, never a product cut-out or the flat "M" tile).
+- Model rotation (Jonny, 8–10 Dec): at least 3 of the 4 articles each week are model articles, one each for HERA Z20, R20 and V8, taken in backlog order per model (HERA Z20: 20, 29, 30; R20: 22, 24, 26; V8: 25, 31, 32; then 27, the three-model comparison). The fourth supports the hub (28, then 14 and 18). Every model article links to its model page in the first section and the next step; when it goes live it is added to that model page's Further reading.
+- Measurement per model: `data/tracking-models.csv` (12 German searches, 4 per model), run with `node scripts/dataforseo/baseline.mjs --list=models` in the Monday reading (writes `reports/data/google-models-<date>.json`); the 20-search `tracking-list.csv` stays unchanged so the dashboard measures remain comparable. The Monday report adds a short per-model line (positions, plus Search Console clicks and impressions on the three model pages when Jonny or Gabe send them).
+- Images: every article gets an in-context photo (Unsplash via Framer image search, 2400px, never used on another article, never a product cut-out or the flat "M" tile). Look at every candidate at full size before choosing: an ultrasound scan, an ultrasound system or a clinical conversation in a practice, matching the article's speciality. Reject patient-only or lifestyle shots, other devices that only look similar (on 10 Dec one "ultrasound" result was a tattoo machine), and any photo where a competitor's logo is readable. Jonny's Drive folder cannot be viewed from cloud sessions (Unsplash blocks the IDs, files too large for the connector).
 
 ## Backlog
 Ordered. Status: live / staging / next. Keywords from docs/05-samsung-ultrasound-cluster.md.
@@ -52,16 +54,20 @@ Ordered. Status: live / staging / next. Keywords from docs/05-samsung-ultrasound
 | 16 | Elastografie, Kontrastmittel, 3D/4D: welche Pakete lohnen sich? | elastografie ultraschall | live 8 Dec (planned 9 Dec, went live early) |
 | 17 | Ultraschallgerät für die Physiotherapie und Sportmedizin | ultraschall physiotherapie gerät | live 8 Dec (planned 11 Dec, went live early) |
 | 18 | DICOM, PACS und Praxissoftware: Ultraschallbilder richtig anbinden | dicom ultraschall praxissoftware | later (after 19–28) |
-| 19 | Ultraschallgerät für die gynäkologische Praxis kaufen: die Checkliste | ultraschallgerät gynäkologie kaufen, ultraschallgerät frauenarzt, ultraschallgerät gynäkologie preise → HERA Z20 | next |
+| 19 | Ultraschallgerät Gynäkologie kaufen: Checkliste | ultraschallgerät gynäkologie kaufen, ultraschallgerät frauenarzt, ultraschallgerät gynäkologie preise → HERA Z20 | staging, planned Fri 11 Dec (draft gmpzmvE4b) |
 | 20 | Pränataldiagnostik: was das Ultraschallgerät können muss | pränataldiagnostik ultraschall, fetale echokardiographie → HERA Z20 | next |
-| 21 | Elastografie der Leber: was das Ultraschallgerät dafür braucht | elastographie leber (50) → R20, V8, V7 | next |
+| 21 | Elastographie der Leber: was das Gerät braucht | elastographie leber (50) → R20, V8, V7 | staging, planned Mon 14 Dec (draft w44H5LzIG) |
 | 22 | Mammasonografie: Anforderungen an das Ultraschallgerät | mammasonographie (40) → R20, V8 | next |
-| 23 | Dopplersonografie in der Praxis: was das Gerät für Gefässe können muss | dopplersonographie (110), gefässultraschall → V8 | next |
+| 23 | Dopplersonographie: was das Gerät können muss | dopplersonographie (110), gefässultraschall → V8 | staging, planned Tue 15 Dec (draft kCn_40E5z) |
 | 24 | Kontrastmittel-Ultraschall (CEUS) in der Radiologie: Gerät und Ablauf | kontrastmittel ultraschall, ceus → R20 | next |
 | 25 | Ein Ultraschallgerät für mehrere Fachrichtungen: wann der Samsung V8 passt | medizinisches ultraschallgerät (70), ultraschallgerät medizin → V8 | next |
 | 26 | Interventioneller Ultraschall und Fusionsbildgebung mit dem Samsung R20 | interventioneller ultraschall, fusionsbildgebung → R20 | next |
 | 27 | Samsung HERA Z20, R20 und V8: die Premium-Klasse im Vergleich | samsung ultraschall, samsung hera z20, samsung r20, samsung v8 → all three | next |
-| 28 | Samsung Medison: wer hinter Samsung Ultraschall steht | samsung medison, samsung ultraschall → Samsung hub | next |
+| 28 | Samsung Medison: wer hinter Samsung Ultraschall steht | samsung medison, samsung ultraschall → Samsung hub | next, after 29–32 (hub support, not a model article) |
+| 29 | Samsung HERA Z20 konfigurieren: Schallköpfe, 3D/4D und Optionen | samsung hera z20 schallkopf, hera z20 optionen → HERA Z20 | next |
+| 30 | Was bestimmt den Preis eines Premium-Ultraschallgeräts für die Gynäkologie? | ultraschallgerät gynäkologie preise (CPC CHF 5.59) → HERA Z20 | next |
+| 31 | Ultraschall für den Bewegungsapparat: Anforderungen an das Gerät | ultraschall bewegungsapparat gerät (no overlap with 17) → V8 | next |
+| 32 | Samsung V8 konfigurieren: Schallköpfe und Optionen für die Gemeinschaftspraxis | samsung v8 schallkopf → V8 | next |
 
 Add topics at the bottom; never reorder live or staged rows.
 

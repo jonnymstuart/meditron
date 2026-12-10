@@ -1,10 +1,13 @@
 // Weekly Google baseline for data/tracking-list.csv: Swiss search volume, meditron.ch position,
 // top 3 competitors, AI Overview presence and citations. Writes reports/data/google-<date>.json
-// Then run report-fill.mjs to update report/data.json. Usage: node scripts/dataforseo/baseline.mjs [--dry-run]
+// Then run report-fill.mjs to update report/data.json. Usage: node scripts/dataforseo/baseline.mjs [--dry-run] [--list=models]
+// --list=models reads data/tracking-models.csv (per-model searches, HERA Z20 / R20 / V8) and writes google-models-<date>.json,
+// so the dashboard's fixed 20-search measures stay comparable month to month.
 import { readFileSync, writeFileSync } from "node:fs";
 import { dfs, CH, LANG, today } from "./lib.mjs";
 const dry = process.argv.includes("--dry-run");
-const rows = readFileSync(new URL("../../data/tracking-list.csv", import.meta.url), "utf8").trim().split("\n").slice(1)
+const list = (process.argv.find(a => a.startsWith("--list=")) ?? "").slice(7);
+const rows = readFileSync(new URL(`../../data/tracking-${list || "list"}.csv`, import.meta.url), "utf8").trim().split("\n").slice(1)
   .map(l => { const m = l.match(/^([^,]*),([^,]*),([^,]*),(.*)$/); return { group: m[1], lang: m[2], keyword: m[3], prompt: m[4].replace(/^"|"$/g, "") }; });
 console.log(rows.length, "rows");
 if (dry) process.exit(0);
@@ -51,7 +54,7 @@ for (const r of rows) {
   const last = results.at(-1);
   console.log(r.lang, r.keyword, "| vol", last.volume, "| pos", last.position ?? "-", JSON.stringify(last.positions_seen), "| AIO", last.ai_overview ? (last.ai_overview_cites_meditron ? "cites us" : "yes") : "no");
 }
-const out = `reports/data/google-${today()}.json`;
+const out = `reports/data/google-${list ? list + "-" : ""}${today()}.json`;
 writeFileSync(out, JSON.stringify({ source: "DataForSEO SERP + Google Ads volume, Switzerland", date: today(), results }, null, 1));
 console.log("wrote", out);
 // Report tiles are filled by report-fill.mjs (same formulas every month).

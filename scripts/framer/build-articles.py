@@ -31,14 +31,14 @@ SLUG = {7: {"en": "samsung-ultrasound-service-training-warranty-switzerland", "d
 SLUG.update({19: {"en": "gynaecology-ultrasound-system-buying-checklist", "de": "ultraschallgeraet-gynaekologie-kaufen-checkliste", "fr": "echographe-gynecologie-checklist-achat", "it": "ecografo-ginecologia-checklist-acquisto"},
              21: {"en": "liver-elastography-ultrasound-system", "de": "elastographie-leber-ultraschallgeraet", "fr": "elastographie-foie-echographe", "it": "elastografia-epatica-ecografo"},
              23: {"en": "doppler-ultrasound-system-requirements", "de": "dopplersonographie-ultraschallgeraet", "fr": "echo-doppler-echographe-cabinet", "it": "ecografia-doppler-ecografo"}})
-DATE = {7: "2026-10-27", 8: "2026-10-29", 9: "2026-10-31", 19: "2026-12-10", 21: "2026-12-11", 23: "2026-12-14"}
+DATE = {7: "2026-10-27", 8: "2026-10-29", 9: "2026-10-31", 19: "2026-12-11", 21: "2026-12-14", 23: "2026-12-15"}
 IMG = {7: "flat-7-D8C8C8.jpg", 8: "flat-1-D9E7D1.jpg", 9: "flat-2-EFDCDF.jpg",
        # in-context Unsplash photos (Framer image search), not used elsewhere on the site
-       19: "https://images.unsplash.com/photo-1770134846141-a7a11976145d?fm=jpg&q=85&w=2400",
-       21: "https://images.unsplash.com/photo-1616161561088-27b0e908db3d?fm=jpg&q=85&w=2400",
+       19: "https://images.unsplash.com/photo-1632053651899-3389100579fb?fm=jpg&q=85&w=2400",
+       21: "https://images.unsplash.com/photo-1793551040893-1c95d7dd28d6?fm=jpg&q=85&w=2400",
        23: "https://images.unsplash.com/photo-1589297598064-8a0c7d8f9909?fm=jpg&q=85&w=2400"}
-ALT = {19: {"en": "Couple holding an ultrasound image of their baby", "de": "Paar hält ein Ultraschallbild ihres Babys", "fr": "Couple tenant une image échographique de leur bébé", "it": "Coppia con l'immagine ecografica del loro bambino"},
-       21: {"en": "Ultrasound images reviewed on a workstation", "de": "Ultraschallbilder werden an einer Arbeitsstation ausgewertet", "fr": "Images échographiques analysées sur une station de travail", "it": "Immagini ecografiche analizzate su una workstation"},
+ALT = {19: {"en": "Gynaecologist talking with a pregnant patient in the examination room", "de": "Gynäkologe im Gespräch mit einer schwangeren Patientin im Untersuchungsraum", "fr": "Gynécologue en discussion avec une patiente enceinte en salle d'examen", "it": "Ginecologo a colloquio con una paziente incinta in sala visita"},
+       21: {"en": "Ultrasound image with measurement markers", "de": "Ultraschallbild mit Messmarken", "fr": "Image échographique avec repères de mesure", "it": "Immagine ecografica con marcatori di misura"},
        23: {"en": "Practitioner next to an ultrasound system in an examination room", "de": "Fachperson neben einem Ultraschallgerät im Untersuchungsraum", "fr": "Professionnelle à côté d'un échographe en salle d'examen", "it": "Professionista accanto a un ecografo in sala visita"}}
 
 def strip(s): return html.unescape(re.sub('<[^>]+>', '', s)).strip()
