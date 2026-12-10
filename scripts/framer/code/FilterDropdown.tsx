@@ -148,6 +148,23 @@ export default function FilterDropdown(props: FilterDropdownProps) {
                 }}
             >
                 <span style={{ whiteSpace: "nowrap" }}>{label}</span>
+                {open && (
+                    // concave fillet where the tab meets the panel's top edge
+                    <span
+                        aria-hidden="true"
+                        style={{
+                            position: "absolute",
+                            bottom: 0,
+                            [flipRight ? "left" : "right"]: -RADIUS,
+                            width: RADIUS,
+                            height: RADIUS,
+                            pointerEvents: "none",
+                            background: `radial-gradient(circle at ${
+                                flipRight ? "0% 0%" : "100% 0%"
+                            }, transparent ${RADIUS - 0.5}px, ${PANEL_BG} ${RADIUS}px)`,
+                        }}
+                    />
+                )}
                 <svg
                     width={8}
                     height={4}
