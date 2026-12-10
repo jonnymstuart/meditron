@@ -19,14 +19,17 @@ await withFramer(async (framer) => {
   const items = [], arts = [];
   for (const n of nums) {
     const a = JSON.parse(fs.readFileSync(new URL(`./.cache/a${n}.json`, import.meta.url), "utf8")); arts.push(a);
-    const bytes = new Uint8Array(fs.readFileSync(`/home/user/meditron/content/images/${a.image}`));
-    const img = await framer.uploadImage({ image: { bytes, mimeType: "image/jpeg" }, name: `insights-${a.slug.en}.jpg`, altText: a.langs.en.title });
+    // a.image: a file in content/images/, or an https URL (in-context photo, downloaded and uploaded)
+    const bytes = /^https?:/.test(a.image) ? new Uint8Array(await (await fetch(a.image)).arrayBuffer())
+      : new Uint8Array(fs.readFileSync(`/home/user/meditron/content/images/${a.image}`));
+    const altEn = a.alt?.en ?? a.langs.en.title;
+    const img = await framer.uploadImage({ image: { bytes, mimeType: "image/jpeg" }, name: `insights-${a.slug.en}.jpg`, altText: altEn });
     items.push({ ...(existing.has(a.slug.en) ? { id: existing.get(a.slug.en) } : {}), slug: a.slug.en, draft: asDraft,
       slugByLocale: Object.fromEntries(Object.entries(LOC).filter(([l]) => a.slug[l]).map(([l, id]) => [id, { action: "set", value: a.slug[l] }])),
       fieldData: {
         xusWsRBZC: { type: "string", value: a.langs.en.title, valueByLocale: byLoc(a, (x) => x.title) },
         EYfJm_pqU: { type: "enum", value: "VbiNulsKs" },
-        dyaYO3k6o: { type: "image", value: img.url, alt: a.langs.en.title },
+        dyaYO3k6o: { type: "image", value: img.url, alt: altEn },
         Rzh74yeS0: { type: "string", value: a.langs.en.intro, valueByLocale: byLoc(a, (x) => x.intro) },
         u4L7POZvL: { type: "formattedText", value: a.langs.en.body, valueByLocale: byLoc(a, (x) => x.body) },
         QGmLkzs2Z: { type: "collectionReference", value: AUTHOR[a.author] },
@@ -37,6 +40,13 @@ await withFramer(async (framer) => {
   const now = await news.getItems(); const ids = {};
   for (const a of arts) { const it = now.find((i) => i.slug === a.slug.en); ids[a.n] = it.id;
     console.log(`#${a.n} ${it.id} ${it.slug} draft=${it.draft} date=${it.fieldData.VGodevXNq?.value} de-slug=${it.slugByLocale?.[LOC.de]?.value} it-title=${it.fieldData.xusWsRBZC?.valueByLocale?.[LOC.it]?.status} img=${!!it.fieldData.dyaYO3k6o?.value}`); }
+  // localized image alt text (CMS image alt is a localization source, not a valueByLocale field)
+  const groups = await framer.getLocalizationGroups(); const vbs = {};
+  for (const a of arts.filter((x) => x.alt)) for (const g of groups.filter((g) => g.type === "collection-item"))
+    for (const s of g.sources.filter((s) => s.type === "altText" && s.value === a.alt.en))
+      vbs[s.id] = Object.fromEntries(Object.entries(LOC).filter(([l]) => a.alt[l]).map(([l, id]) => [id, { action: "set", value: a.alt[l] }]));
+  if (Object.keys(vbs).length) await framer.setLocalizationData({ valuesBySource: vbs });
+  console.log("image alt localized:", Object.keys(vbs).length);
   const have = new Set((await faq.getItems()).map((r) => r.slug)); const rows = [];
   for (const a of arts) a.langs.en.faq.forEach(([q, ans], i) => { const slug = `${a.slug.en}-${i + 1}`.slice(0, 80); if (have.has(slug)) return;
     rows.push({ slug, fieldData: { vkOdkDocK: { type: "string", value: q, valueByLocale: byLoc(a, (x) => x.faq[i][0]) }, hF3or4UG4: { type: "string", value: ans, valueByLocale: byLoc(a, (x) => x.faq[i][1]) },

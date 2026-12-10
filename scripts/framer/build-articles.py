@@ -12,8 +12,13 @@ ROLE = {"Nikita Müller": {"en": "Sales Consultant Ultrasound", "de": "Kundenber
         "Dr. Henri Hagenmüller": {"en": "Managing Director", "de": "Geschäftsführer", "fr": "Directeur général", "it": "Direttore generale"},
         "Christelle Sam-Hine": {"en": "Applications Specialist Ultrasound", "de": "Applikationsspezialistin Ultraschall", "fr": "Spécialiste d'application échographie", "it": "Specialista applicativa ecografia"}}
 # article -> (author, reviewer)
-AUTH = {7: ("Christelle Sam-Hine", "Dr. Henri Hagenmüller"), 8: ("Dr. Henri Hagenmüller", "Nikita Müller"), 9: ("Nikita Müller", "Christelle Sam-Hine")}
-MONTH = {"en": "October 2026", "de": "Oktober 2026", "fr": "octobre 2026", "it": "ottobre 2026"}
+AUTH = {7: ("Christelle Sam-Hine", "Dr. Henri Hagenmüller"), 8: ("Dr. Henri Hagenmüller", "Nikita Müller"), 9: ("Nikita Müller", "Christelle Sam-Hine"),
+        19: ("Nikita Müller", "Christelle Sam-Hine"), 21: ("Christelle Sam-Hine", "Dr. Henri Hagenmüller"), 23: ("Christelle Sam-Hine", "Nikita Müller")}
+OCT = {"en": "October 2026", "de": "Oktober 2026", "fr": "octobre 2026", "it": "ottobre 2026"}
+DEC = {"en": "December 2026", "de": "Dezember 2026", "fr": "décembre 2026", "it": "dicembre 2026"}
+def MONTH_OF(n): return DEC if n >= 19 else OCT
+# feminine author label for articles from 19 on (Christelle)
+FEM = {"de": ("Autor:", "Autorin:"), "fr": ("Auteur :", "Auteure :"), "it": ("Autore:", "Autrice:"), "en": ("Author:", "Author:")}
 BYL = {"en": ("Last reviewed: {m}. Author: {a}, {ar}.", "Author: {a}, {ar}, Meditron SA. Reviewed by: {r}, {rr}. Last updated: {m}."),
        "de": ("Zuletzt geprüft: {m}. Autor: {a}, {ar}.", "Autor: {a}, {ar}, Meditron SA. Geprüft von: {r}, {rr}. Zuletzt aktualisiert: {m}."),
        "fr": ("Dernière révision : {m}. Auteur : {a}, {ar}.", "Auteur : {a}, {ar}, Meditron SA. Relu par : {r}, {rr}. Dernière mise à jour : {m}."),
@@ -23,8 +28,18 @@ TOC_H2 = {"en": "Contents", "de": "Inhalt", "fr": "Sommaire", "it": "Indice"}
 SLUG = {7: {"en": "samsung-ultrasound-service-training-warranty-switzerland", "de": "samsung-ultraschall-service-schulung-garantie-schweiz", "fr": "echographe-samsung-service-formation-garantie-suisse", "it": "ecografo-samsung-assistenza-formazione-garanzia-svizzera"},
         8: {"en": "ultrasound-leasing-medical-practice-switzerland", "de": "ultraschall-leasing-arztpraxis", "fr": "leasing-echographe-cabinet-medical", "it": "leasing-ecografo-studio-medico"},
         9: {"en": "buying-an-ultrasound-machine-checklist-gp-practice", "de": "ultraschallgeraet-kaufen-checkliste-hausarztpraxis", "fr": "acheter-un-echographe-checklist-cabinet-medecine-generale", "it": "acquistare-un-ecografo-checklist-studio-medicina-generale"}}
-DATE = {7: "2026-10-27", 8: "2026-10-29", 9: "2026-10-31"}
-IMG = {7: "flat-7-D8C8C8.jpg", 8: "flat-1-D9E7D1.jpg", 9: "flat-2-EFDCDF.jpg"}
+SLUG.update({19: {"en": "gynaecology-ultrasound-system-buying-checklist", "de": "ultraschallgeraet-gynaekologie-kaufen-checkliste", "fr": "echographe-gynecologie-checklist-achat", "it": "ecografo-ginecologia-checklist-acquisto"},
+             21: {"en": "liver-elastography-ultrasound-system", "de": "elastographie-leber-ultraschallgeraet", "fr": "elastographie-foie-echographe", "it": "elastografia-epatica-ecografo"},
+             23: {"en": "doppler-ultrasound-system-requirements", "de": "dopplersonographie-ultraschallgeraet", "fr": "echo-doppler-echographe-cabinet", "it": "ecografia-doppler-ecografo"}})
+DATE = {7: "2026-10-27", 8: "2026-10-29", 9: "2026-10-31", 19: "2026-12-10", 21: "2026-12-11", 23: "2026-12-14"}
+IMG = {7: "flat-7-D8C8C8.jpg", 8: "flat-1-D9E7D1.jpg", 9: "flat-2-EFDCDF.jpg",
+       # in-context Unsplash photos (Framer image search), not used elsewhere on the site
+       19: "https://images.unsplash.com/photo-1770134846141-a7a11976145d?fm=jpg&q=85&w=2400",
+       21: "https://images.unsplash.com/photo-1616161561088-27b0e908db3d?fm=jpg&q=85&w=2400",
+       23: "https://images.unsplash.com/photo-1589297598064-8a0c7d8f9909?fm=jpg&q=85&w=2400"}
+ALT = {19: {"en": "Couple holding an ultrasound image of their baby", "de": "Paar hält ein Ultraschallbild ihres Babys", "fr": "Couple tenant une image échographique de leur bébé", "it": "Coppia con l'immagine ecografica del loro bambino"},
+       21: {"en": "Ultrasound images reviewed on a workstation", "de": "Ultraschallbilder werden an einer Arbeitsstation ausgewertet", "fr": "Images échographiques analysées sur une station de travail", "it": "Immagini ecografiche analizzate su una workstation"},
+       23: {"en": "Practitioner next to an ultrasound system in an examination room", "de": "Fachperson neben einem Ultraschallgerät im Untersuchungsraum", "fr": "Professionnelle à côté d'un échographe en salle d'examen", "it": "Professionista accanto a un ecografo in sala visita"}}
 
 def strip(s): return html.unescape(re.sub('<[^>]+>', '', s)).strip()
 
@@ -42,7 +57,8 @@ def convert(n, l):
         faq = [(strip(q), strip(a)) for q, a in re.findall(r'<p><b>(.*?)</b></p>\s*<p>(.*?)</p>', m.group(1), re.S)]
         h = h[:m.start()] + h[m.end():]
     h = re.sub(r'<hr>\s*<p><i>[^<]*\[[^<]*</i></p>\s*$', '', h.strip())
-    a, r = AUTH[n]; first, last = BYL[l]
+    a, r = AUTH[n]; first, last = BYL[l]; MONTH = MONTH_OF(n)
+    if n >= 19 and a == "Christelle Sam-Hine": first, last = (x.replace(*FEM[l], 1) for x in (first, last))
     h = re.sub(r'<p><i>[^<]*\[[^<]*\]\.?</i></p>', '<p><em>' + first.format(a=a, ar=ROLE[a][l], m=MONTH[l]) + '</em></p>', h, count=1)
     h = h.rstrip() + '\n<p><em>' + last.format(a=a, ar=ROLE[a][l], r=r, rr=ROLE[r][l], m=MONTH[l]) + '</em></p>\n'
     assert '[' not in strip(h), f"placeholder left in a{n}-{l}"
@@ -50,7 +66,7 @@ def convert(n, l):
 
 os.makedirs(OUT, exist_ok=True)
 for n in [int(x) for x in sys.argv[1:]]:
-    out = {"n": n, "slug": SLUG[n], "author": AUTH[n][0], "date": DATE[n], "image": IMG[n], "langs": {}}
+    out = {"n": n, "slug": SLUG[n], "author": AUTH[n][0], "date": DATE[n], "image": IMG[n], "alt": ALT.get(n), "langs": {}}
     for l in LANGS:
         if not os.path.exists(f'{D}/a{n}-{l}.html'): print(f"a{n}-{l}: missing, skipped"); continue
         t, b, f, meta = convert(n, l)

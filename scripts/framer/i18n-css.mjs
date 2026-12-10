@@ -6,7 +6,7 @@
 // Usage: node scripts/framer/i18n-css.mjs [--dry]
 import { withFramer } from "./lib.mjs";
 const SEL = ["de", "fr", "it"].map(l => `html[lang="${l}"] .framer-text`).join(", ");
-const CSS = `<style id="mtr-i18n">${SEL} { -webkit-hyphens: auto !important; hyphens: auto !important; hyphenate-limit-chars: 8 4 4; -webkit-hyphenate-limit-before: 4; -webkit-hyphenate-limit-after: 4; }</style>`;
+const CSS = `<style id="mtr-i18n">${SEL} { -webkit-hyphens: auto !important; hyphens: auto !important; hyphenate-limit-chars: 8 4 4; -webkit-hyphenate-limit-before: 4; -webkit-hyphenate-limit-after: 4; } .--framer-cookie-banner-container p { line-height: 1.45 !important; }</style>`;
 await withFramer(async (f) => {
   const cur = (await f.getCustomCode())?.headEnd?.html ?? "";
   const next = cur.includes('id="mtr-i18n"') ? cur.replace(/<style id="mtr-i18n">[\s\S]*?<\/style>/, CSS) : (cur + "\n" + CSS).trim();
