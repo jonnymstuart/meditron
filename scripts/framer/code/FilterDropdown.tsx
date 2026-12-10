@@ -20,12 +20,21 @@ interface FilterDropdownProps {
 }
 
 const CHEVRON_PATH = "M 8 4 L 4 0 L 0 4"
+const PANEL_BG = "#ffffff"
+const OPEN_TEXT = "#102C47"
+const RADIUS = 16
+// The tab is padded by PAD_Y/PAD_X and pulled back by the same negative
+// margin, so opening it never moves the label or the row around it.
+const PAD_Y = 8
+const PAD_X = 12
 
 /**
  * Filter Dropdown
  *
- * Trigger + scrollable options popover. Drop Filter option
- * instances into the Options slot.
+ * Trigger + scrollable options panel. Drop Filter option
+ * instances into the Options slot. When open, the trigger turns
+ * into a white tab and the panel hangs flush below it, so the two
+ * read as one shape (Jonny, 10 Dec: "connected, not a bubble").
  *
  * @framerIntrinsicWidth 80
  * @framerIntrinsicHeight 24
@@ -119,7 +128,14 @@ export default function FilterDropdown(props: FilterDropdownProps) {
                     alignItems: "center",
                     gap: 10,
                     cursor: "pointer",
-                    color: textColor,
+                    position: "relative",
+                    zIndex: open ? 101 : "auto",
+                    padding: `${PAD_Y}px ${PAD_X}px`,
+                    margin: `-${PAD_Y}px -${PAD_X}px`,
+                    background: open ? PANEL_BG : "transparent",
+                    borderRadius: `${RADIUS}px ${RADIUS}px 0 0`,
+                    transition: "background 150ms ease, color 150ms ease",
+                    color: open ? OPEN_TEXT : textColor,
                     fontWeight: 600,
                     fontSize: 14,
                     lineHeight: "1.4em",
@@ -139,7 +155,7 @@ export default function FilterDropdown(props: FilterDropdownProps) {
                     fill="none"
                     aria-hidden="true"
                     style={{
-                        transform: "rotate(180deg)",
+                        transform: open ? "none" : "rotate(180deg)",
                         flexShrink: 0,
                         transition: "transform 150ms ease",
                         marginTop: 2,
@@ -147,7 +163,7 @@ export default function FilterDropdown(props: FilterDropdownProps) {
                 >
                     <path
                         d={CHEVRON_PATH}
-                        stroke={textColor}
+                        stroke={open ? OPEN_TEXT : textColor}
                         strokeLinecap="round"
                         strokeLinejoin="round"
                         fill="transparent"
@@ -161,23 +177,25 @@ export default function FilterDropdown(props: FilterDropdownProps) {
                     className="fd-panel"
                     style={{
                         position: "absolute",
-                        top: "calc(100% + 8px)",
-                        left: flipRight ? "auto" : 0,
-                        right: flipRight ? 0 : "auto",
+                        top: `calc(100% + ${PAD_Y}px)`,
+                        left: flipRight ? "auto" : -PAD_X,
+                        right: flipRight ? -PAD_X : "auto",
                         zIndex: 100,
                         width: panelWidth,
                         maxHeight,
                         overflowY: "auto",
                         overflowX: "hidden",
-                        background: "#ffffff",
-                        borderRadius: 16,
+                        background: PANEL_BG,
+                        borderRadius: flipRight
+                            ? `${RADIUS}px 0 ${RADIUS}px ${RADIUS}px`
+                            : `0 ${RADIUS}px ${RADIUS}px ${RADIUS}px`,
                         boxShadow: "0px 10px 20px 0px rgba(0,0,0,0.05)",
                         padding: "8px",
                         boxSizing: "border-box",
                         display: "flex",
                         flexDirection: "column",
                         alignItems: "stretch",
-                        animation: "fdFadeIn 150ms ease",
+                        animation: "fdFadeIn 120ms ease",
                     }}
                 >
                     {items.map((child, i) => (
@@ -197,7 +215,7 @@ export default function FilterDropdown(props: FilterDropdownProps) {
             )}
             <style>{`
                 @keyframes fdFadeIn {
-                    from { opacity: 0; transform: translateY(-4px); }
+                    from { opacity: 0; }
                     to { opacity: 1; transform: translateY(0); }
                 }
                 @media (prefers-reduced-motion: reduce) {
