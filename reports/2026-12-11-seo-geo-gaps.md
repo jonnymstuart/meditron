@@ -10,6 +10,23 @@ Sources:
 
 Ranked by what it is worth to Meditron, weighed against the effort and whether it needs the client.
 
+## Focus filter (Jonny, 11 Dec)
+
+Priority is German only: the HERA Z20, R20 and V8 model pages, and "samsung ultraschall". Through that filter:
+
+1. Get the new German addresses indexed: the hub, HERA Z20, R20 and V8 (Gabe, this week).
+2. Fix the wrong pages in German search:
+   - "samsung hera z20" shows the R20 page;
+   - "samsung ultraschall" shows the V7 page;
+   - "samsung v8 ultraschall" is at 43.
+   Fixes: the hub's first screen answers "Samsung Ultraschall in der Schweiz"; each model page names its own model in its headings, and other models only as related.
+3. Publish the R20 article (Mon 14 Dec) and the V8 article (Tue 15 Dec), each added to Further reading on its model page.
+4. German model pages open with "erhältlich in der Schweiz bei Meditron, der offiziellen Samsung-Vertretung", so AI answers name Meditron.
+5. One FAQ block per page in the structured data.
+6. German price guide: answer first (it ranks 7, but no AI answer names Meditron).
+
+Parked: French, Italian and English work, the other Samsung models (HS40, HERA W10, HS60, HM70 EVO), and the used-equipment page. The "ultraschallgerät" category page stays secondary: it goes live once Henri has proofread it.
+
 ## 1. German category term "ultraschallgerät" has no page built for it
 
 - Evidence:
