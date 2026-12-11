@@ -1,15 +1,22 @@
-// Site-wide CSS for rich-text tables (headEnd): no bold in tables, full width, and on phones the table
-// scrolls sideways with a minimum cell width instead of breaking words. Thumbnail cells are exempt from the phone
-// minimum width. Tile size comes from the files (Framer shows rich-text images at half
-// their pixel size, so 68px files = 34px). The thumbnail column shrinks to the tile + 15px cell padding (width: 1px);
-// the "Model" header text may overflow into the next column. The editor ignores this CSS and shows a wider gap. Keeps any other headEnd code.
+// Site-wide CSS and a small script for rich-text tables (headEnd), source: scripts/framer/code/mtr-table.html.
+// Desktop: no bold in tables, full width, tabular numerals, thumbnail column shrinks to the tile.
+// Phones (< 810px): the Framer table wrapper scrolls sideways; tables with 4+ columns get readable column widths
+// and a pinned first column (solid page colour, hairline, soft shadow once scrolled); any table that still overflows
+// pins its first column too; a fade on the right edge shows there is more. The script only sets data-mtr-wide /
+// -more / -scrolled on each wrapper. The editor ignores headEnd code. Keeps any other headEnd code.
+// Usage: node scripts/framer/table-css.mjs [--dry]
+import { readFileSync } from "fs";
 import { withFramer } from "./lib.mjs";
-const CSS = `<style id="mtr-table">.framer-text table th, .framer-text table th *, .framer-text table strong, .framer-text table b { font-weight: 400 !important; } .framer-text table { width: 100%; } .framer-text table:has(img) tr > :first-child { width: 1px; min-width: 0 !important; } .framer-text table:has(img) th:first-child p { width: 0; overflow: visible; white-space: nowrap; } @media (max-width: 809px) { .framer-text table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; } .framer-text table th, .framer-text table td { min-width: 150px; } .framer-text table:has(img) tr > :first-child { min-width: 0 !important; } }</style>`;
+const SRC = readFileSync(new URL("./code/mtr-table.html", import.meta.url), "utf8").trim();
+const STYLE = SRC.match(/<style id="mtr-table">[\s\S]*?<\/style>/)[0], SCRIPT = SRC.match(/<script id="mtr-table-js">[\s\S]*?<\/script>/)[0];
+const put = (html, re, block) => re.test(html) ? html.replace(re, block) : (html + "\n" + block).trim();
 await withFramer(async (f) => {
   const cur = (await f.getCustomCode())?.headEnd?.html ?? "";
-  const next = cur.includes('id="mtr-table"') ? cur.replace(/<style id="mtr-table">[\s\S]*?<\/style>/, CSS) : (cur + "\n" + CSS).trim();
-  console.log("before:", cur.slice(0, 400));
-  if (process.argv.includes("--dry")) return;
+  let next = put(cur, /<style id="mtr-table">[\s\S]*?<\/style>/, STYLE);
+  next = put(next, /<script id="mtr-table-js">[\s\S]*?<\/script>/, SCRIPT);
+  console.log("headEnd blocks before:", (cur.match(/<(style|script)[^>]*id="[^"]+"/g) || []).join(" "));
+  if (process.argv.includes("--dry")) { console.log("length", cur.length, "->", next.length); return; }
   await f.setCustomCode({ html: next, location: "headEnd" });
-  console.log("after:", (await f.getCustomCode())?.headEnd?.html);
+  const after = (await f.getCustomCode())?.headEnd?.html ?? "";
+  console.log("read-back has style:", after.includes(STYLE), "| script:", after.includes(SCRIPT), "| other code kept:", cur.replace(/<style id="mtr-table">[\s\S]*?<\/style>/, "").trim().split("\n").every(l => after.includes(l.trim())));
 });
