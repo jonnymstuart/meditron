@@ -1,8 +1,9 @@
 import "dotenv/config";
 const BASE = "https://api.dataforseo.com/v3";
 const auth = () => {
-  const l = process.env.DATAFORSEO_LOGIN, p = process.env.DATAFORSEO_PASSWORD;
-  if (!l || !p) throw new Error("DATAFORSEO_LOGIN / DATAFORSEO_PASSWORD missing (.env)");
+  // Either DATAFORSEO_LOGIN / DATAFORSEO_PASSWORD (.env or environment variables), or a network secret saved on the
+  // Meditron cloud environment for api.dataforseo.com: then the session proxy replaces this placeholder login.
+  const l = process.env.DATAFORSEO_LOGIN || "placeholder", p = process.env.DATAFORSEO_PASSWORD || "placeholder";
   return "Basic " + Buffer.from(`${l}:${p}`).toString("base64");
 };
 export async function dfs(path, body, attempt = 1) {
