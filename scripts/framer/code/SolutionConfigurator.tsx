@@ -8,7 +8,7 @@ import {
     type ComponentType,
     type CSSProperties,
 } from "react"
-import { addPropertyControls, ControlType, RenderTarget } from "framer"
+import { addPropertyControls, ControlType, RenderTarget, useLocaleInfo } from "framer"
 import { createPortal } from "react-dom"
 
 const FONT_FAMILY =
@@ -633,14 +633,11 @@ const STR: Record<string, Record<string, string>> = {
     },
 }
 
-// Locale is read from the URL, but only after mount — during SSR (and the
-// first client render, so hydration output matches) everything is English.
+// Locale comes from Framer's useLocaleInfo (set at the top of each render), so the server-rendered HTML that
+// Google reads is already in the page language. 12 Dec 2026: before, SSR was always English on /de/, /fr/, /it/.
 let mountedOnce = false
-const getLocale = () => {
-    if (typeof window === "undefined" || !mountedOnce) return "en"
-    const seg = window.location.pathname.split("/")[1]
-    return seg === "de" || seg === "fr" || seg === "it" ? seg : "en"
-}
+let currentLocale = "en"
+const getLocale = () => currentLocale
 
 const EN = STR.en
 const tr = (key: string, vars?: Record<string, string | number>) => {
@@ -1137,6 +1134,10 @@ export default function SolutionConfigurator(props: SolutionConfiguratorProps) {
         font,
         style,
     } = props
+
+    const { activeLocale } = useLocaleInfo()
+    const lc = String(activeLocale?.code || "en").slice(0, 2).toLowerCase()
+    currentLocale = lc === "de" || lc === "fr" || lc === "it" ? lc : "en"
 
     const headingRef = useRef<HTMLHeadingElement>(null)
     const previousStep = useRef<StepId | null>(null)
