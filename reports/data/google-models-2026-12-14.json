@@ -1,0 +1,391 @@
+{
+ "source": "DataForSEO SERP + Google Ads volume, Switzerland",
+ "date": "2026-12-14",
+ "results": [
+  {
+   "group": "HERA Z20",
+   "lang": "de",
+   "keyword": "samsung hera z20",
+   "prompt": "Welches Ultraschallgerät von Samsung eignet sich für die Gynäkologie?",
+   "date": "2026-12-14",
+   "volume": null,
+   "position": 12,
+   "positions_seen": [
+    8,
+    12,
+    19
+   ],
+   "url": "https://www.meditron.ch › news-events › samsung-r20-...",
+   "top3": [
+    "smdmedical.ch",
+    "global.samsungsuite.com",
+    "global.samsungsuite.com"
+   ],
+   "ai_overview": true,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": [
+    "google.com"
+   ]
+  },
+  {
+   "group": "HERA Z20",
+   "lang": "de",
+   "keyword": "ultraschallgerät gynäkologie kaufen",
+   "prompt": "Welches Ultraschallgerät eignet sich für eine gynäkologische Praxis in der Schweiz?",
+   "date": "2026-12-14",
+   "volume": 10,
+   "position": null,
+   "positions_seen": [
+    null,
+    null,
+    null
+   ],
+   "url": null,
+   "top3": [
+    "www.artmedicalsuisse.ch",
+    "www.artmedicalsuisse.ch",
+    "www.artmedicalsuisse.ch"
+   ],
+   "ai_overview": false,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": []
+  },
+  {
+   "group": "HERA Z20",
+   "lang": "de",
+   "keyword": "ultraschallgerät gynäkologie preise",
+   "prompt": "Was kostet ein Ultraschallgerät für die Gynäkologie in der Schweiz?",
+   "date": "2026-12-14",
+   "volume": 10,
+   "position": null,
+   "positions_seen": [
+    null,
+    null,
+    10
+   ],
+   "url": "https://www.meditron.ch › Startseite › News & Ratgeber",
+   "top3": [
+    "medidor.ch",
+    "www.orellfuessli.ch",
+    "www.orellfuessli.ch"
+   ],
+   "ai_overview": false,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": []
+  },
+  {
+   "group": "HERA Z20",
+   "lang": "de",
+   "keyword": "ultraschallgerät frauenarzt",
+   "prompt": "Welches Ultraschallgerät brauchen Frauenärzte?",
+   "date": "2026-12-14",
+   "volume": 20,
+   "position": 48,
+   "positions_seen": [
+    46,
+    null,
+    48
+   ],
+   "url": "https://www.meditron.ch › Startseite › News & Ratgeber",
+   "top3": [
+    "www.seybold-medtech.de",
+    "medizinio.de",
+    "gyn-med.ch"
+   ],
+   "ai_overview": true,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": [
+    "google.com"
+   ]
+  },
+  {
+   "group": "R20",
+   "lang": "de",
+   "keyword": "samsung r20",
+   "prompt": "Was kann das Samsung R20 Ultraschallgerät?",
+   "date": "2026-12-14",
+   "volume": 10,
+   "position": 7,
+   "positions_seen": [
+    7,
+    7,
+    8
+   ],
+   "url": "https://www.meditron.ch › Startseite › News & Ratgeber",
+   "top3": [
+    "thelivenagpur.com",
+    "www.sammyfans.com",
+    "smdmedical.ch"
+   ],
+   "ai_overview": true,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": [
+    "google.com",
+    "www.google.com"
+   ]
+  },
+  {
+   "group": "R20",
+   "lang": "de",
+   "keyword": "elastographie leber",
+   "prompt": "Welches Ultraschallgerät eignet sich für die Elastographie der Leber?",
+   "date": "2026-12-14",
+   "volume": 50,
+   "position": null,
+   "positions_seen": [
+    null,
+    null,
+    null
+   ],
+   "url": null,
+   "top3": [
+    "myresultlab.com",
+    "www-ajronline-org.biblioteca.seram.es",
+    "www.radiology.ca"
+   ],
+   "ai_overview": true,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": [
+    "google.com"
+   ]
+  },
+  {
+   "group": "R20",
+   "lang": "de",
+   "keyword": "mammasonographie",
+   "prompt": "Welches Ultraschallgerät eignet sich für die Mammasonographie?",
+   "date": "2026-12-14",
+   "volume": 40,
+   "position": null,
+   "positions_seen": [
+    null,
+    null,
+    null
+   ],
+   "url": null,
+   "top3": [
+    "freiburg.krebsliga.ch",
+    "archiv.ever.ch",
+    "quantisana.ch"
+   ],
+   "ai_overview": true,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": [
+    "google.com"
+   ]
+  },
+  {
+   "group": "R20",
+   "lang": "de",
+   "keyword": "kontrastmittel ultraschall",
+   "prompt": "Welches Ultraschallgerät eignet sich für Kontrastmittel-Ultraschall?",
+   "date": "2026-12-14",
+   "volume": 10,
+   "position": null,
+   "positions_seen": [
+    null,
+    null,
+    null
+   ],
+   "url": null,
+   "top3": [
+    "www.paradisi.de",
+    "www.aerzteblatt.de",
+    "www.studysmarter.de"
+   ],
+   "ai_overview": true,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": [
+    "google.com"
+   ]
+  },
+  {
+   "group": "V8",
+   "lang": "de",
+   "keyword": "samsung v8",
+   "prompt": "Für wen eignet sich das Samsung V8 Ultraschallgerät?",
+   "date": "2026-12-14",
+   "volume": 10,
+   "position": 32,
+   "positions_seen": [
+    32,
+    43,
+    32
+   ],
+   "url": "https://www.meditron.ch › aktuelles › welches-samsung...",
+   "top3": [
+    "www.toppreise.ch",
+    "news.samsung.com",
+    "www.samsung.com"
+   ],
+   "ai_overview": false,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": []
+  },
+  {
+   "group": "V8",
+   "lang": "de",
+   "keyword": "samsung v8 preis",
+   "prompt": "Was kostet ein Samsung V8 Ultraschallgerät in der Schweiz?",
+   "date": "2026-12-14",
+   "volume": null,
+   "position": null,
+   "positions_seen": [
+    null,
+    null,
+    null
+   ],
+   "url": null,
+   "top3": [
+    "profi-kahrs.ch",
+    "www.digitec.ch",
+    "www.galaxus.ch"
+   ],
+   "ai_overview": false,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": []
+  },
+  {
+   "group": "V8",
+   "lang": "de",
+   "keyword": "dopplersonographie",
+   "prompt": "Welches Ultraschallgerät eignet sich für die Dopplersonographie in der Praxis?",
+   "date": "2026-12-14",
+   "volume": 110,
+   "position": null,
+   "positions_seen": [
+    null,
+    null,
+    null
+   ],
+   "url": null,
+   "top3": [
+    "ultraschallkurs.aerzteverlag.de",
+    "ultraschallkurs.aerzteverlag.de",
+    "www.scilit.com"
+   ],
+   "ai_overview": true,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": [
+    "google.com"
+   ]
+  },
+  {
+   "group": "V8",
+   "lang": "de",
+   "keyword": "medizinisches ultraschallgerät",
+   "prompt": "Welches medizinische Ultraschallgerät eignet sich für mehrere Fachrichtungen?",
+   "date": "2026-12-14",
+   "volume": 50,
+   "position": 20,
+   "positions_seen": [
+    20,
+    null,
+    4
+   ],
+   "url": "https://www.meditron.ch › loesungen › ultraschall",
+   "top3": [
+    "www.doccheckshop.ch",
+    "www.praxisdienst.com",
+    "gehealthcare-ultrasound.com"
+   ],
+   "ai_overview": false,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": []
+  },
+  {
+   "group": "Samsung",
+   "lang": "de",
+   "keyword": "samsung ultraschall",
+   "prompt": "Wo kaufe ich ein Samsung Ultraschallgerät in der Schweiz?",
+   "date": "2026-12-14",
+   "volume": 30,
+   "position": 22,
+   "positions_seen": [
+    48,
+    22,
+    12
+   ],
+   "url": "https://www.meditron.ch › Startseite › News & Ratgeber",
+   "top3": [
+    "www.doccheckshop.ch",
+    "www.samsung.com",
+    "www.galaxus.ch"
+   ],
+   "ai_overview": false,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": []
+  },
+  {
+   "group": "Samsung",
+   "lang": "de",
+   "keyword": "samsung ultraschallgerät",
+   "prompt": "Wer ist der offizielle Samsung Ultraschall Distributor in der Schweiz?",
+   "date": "2026-12-14",
+   "volume": 10,
+   "position": null,
+   "positions_seen": [
+    7,
+    null,
+    null
+   ],
+   "url": "https://www.meditron.ch › Startseite › News & Ratgeber",
+   "top3": [
+    "smdmedical.ch",
+    "www.samsunghealthcare.com",
+    "smdmedical.ch"
+   ],
+   "ai_overview": false,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": []
+  },
+  {
+   "group": "Samsung",
+   "lang": "de",
+   "keyword": "samsung ultraschall preis",
+   "prompt": "Was kostet ein Samsung Ultraschallgerät in der Schweiz?",
+   "date": "2026-12-14",
+   "volume": 10,
+   "position": 27,
+   "positions_seen": [
+    7,
+    27,
+    30
+   ],
+   "url": "https://www.meditron.ch › ... › Samsung CV1-8A",
+   "top3": [
+    "medizinio.de",
+    "de.bimedis.com",
+    "www.maschinensucher.de"
+   ],
+   "ai_overview": false,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": []
+  },
+  {
+   "group": "V8",
+   "lang": "de",
+   "keyword": "samsung v8 ultraschall",
+   "prompt": "Welche Ultraschallgeräte von Samsung gibt es für die Praxis?",
+   "date": "2026-12-14",
+   "volume": null,
+   "position": 39,
+   "positions_seen": [
+    2,
+    39,
+    null
+   ],
+   "url": "https://www.meditron.ch › Startseite › Produkte",
+   "top3": [
+    "www.meditron.ch",
+    "google.com",
+    "www.bms-ultraschall.de"
+   ],
+   "ai_overview": true,
+   "ai_overview_cites_meditron": false,
+   "ai_overview_sources": [
+    "google.com"
+   ]
+  }
+ ]
+}
