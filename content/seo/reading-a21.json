@@ -1,0 +1,30 @@
+{
+ "en": {
+  "href": "/news-events/liver-elastography-ultrasound-system",
+  "title": "Liver elastography: what the system needs",
+  "text": "Shear wave, fat quantification and workflow, with the R20 as the example."
+ },
+ "de": {
+  "href": "https://www.meditron.ch/de/aktuelles/elastographie-leber-ultraschallgeraet",
+  "title": "Elastographie der Leber: was das Gerät braucht",
+  "text": "Scherwelle, Fettanteil und Ablauf, am Beispiel R20."
+ },
+ "fr": {
+  "href": "https://www.meditron.ch/fr/actualites/elastographie-foie-echographe",
+  "title": "Élastographie du foie : l'échographe qu'il faut",
+  "text": "Onde de cisaillement, graisse et flux de travail, avec le R20."
+ },
+ "it": {
+  "href": "https://www.meditron.ch/it/news-ed-eventi/elastografia-epatica-ecografo",
+  "title": "Elastografia epatica: cosa serve all'ecografo",
+  "text": "Onda di taglio, grasso epatico e flusso di lavoro, con l'R20."
+ },
+ "trim": [
+  ", explained by Meditron, Samsung Healthcare partner since 2012",
+  ", erklärt von Meditron, Samsung Healthcare Partner seit 2012",
+  ", expliqué par Meditron, partenaire Samsung Healthcare depuis 2012",
+  " et réparation des sondes",
+  ", spiegato da Meditron, partner Samsung Healthcare dal 2012",
+  " e riparazione delle sonde"
+ ]
+}

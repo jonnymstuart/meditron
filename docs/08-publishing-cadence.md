@@ -57,7 +57,7 @@ Ordered. Status: live / staging / next. Keywords from docs/05-samsung-ultrasound
 | 18 | DICOM, PACS und Praxissoftware: Ultraschallbilder richtig anbinden | dicom ultraschall praxissoftware | later (after 19–28) |
 | 19 | Ultraschallgerät Gynäkologie kaufen: Checkliste | ultraschallgerät gynäkologie kaufen, ultraschallgerät frauenarzt, ultraschallgerät gynäkologie preise → HERA Z20 | live 11 Dec (gmpzmvE4b), in HERA Z20 Further reading |
 | 20 | Pränataldiagnostik: was das Ultraschallgerät können muss | pränataldiagnostik ultraschall, fetale echokardiographie → HERA Z20 | next |
-| 21 | Elastographie der Leber: was das Gerät braucht | elastographie leber (50) → R20, V8, V7 | staging, planned Mon 14 Dec (draft w44H5LzIG) |
+| 21 | Elastographie der Leber: was das Gerät braucht | elastographie leber (50) → R20, V8, V7 | live 14 Dec (w44H5LzIG), in R20 Further reading |
 | 22 | Mammasonografie: Anforderungen an das Ultraschallgerät | mammasonographie (40) → R20, V8 | next |
 | 23 | Dopplersonographie: was das Gerät können muss | dopplersonographie (110), gefässultraschall → V8 | staging, planned Tue 15 Dec (draft kCn_40E5z) |
 | 24 | Kontrastmittel-Ultraschall (CEUS) in der Radiologie: Gerät und Ablauf | kontrastmittel ultraschall, ceus → R20 | next |
