@@ -1,9 +1,10 @@
 // Runs the AI prompts in data/tracking-list.csv through ChatGPT, Gemini and Perplexity (DataForSEO
 // AI Optimization API) and records whether Meditron is named, whether meditron.ch is cited, and which
-// domains are cited. Writes reports/data/ai-<date>.json. Usage: NODE_USE_ENV_PROXY=1 node scripts/dataforseo/ai-prompts.mjs
+// domains are cited. Writes reports/data/ai-<date>.json. Usage: NODE_USE_ENV_PROXY=1 node scripts/dataforseo/ai-prompts.mjs [--list=models]
 import { readFileSync, writeFileSync } from "node:fs";
 import { dfs, today } from "./lib.mjs";
-const rows = readFileSync(new URL("../../data/tracking-list.csv", import.meta.url), "utf8").trim().split("\n").slice(1)
+const list = (process.argv.find(a => a.startsWith("--list=")) ?? "").slice(7);
+const rows = readFileSync(new URL(`../../data/tracking-${list || "list"}.csv`, import.meta.url), "utf8").trim().split("\n").slice(1)
   .map(l => { const m = l.match(/^([^,]*),([^,]*),([^,]*),(.*)$/); return { group: m[1], lang: m[2], keyword: m[3], prompt: m[4].replace(/^"|"$/g, "") }; });
 const ENGINES = [
   { name: "chatgpt", path: "ai_optimization/chat_gpt/llm_responses/live", model: "gpt-5.5" },
@@ -31,7 +32,7 @@ for (const r of rows) for (const e of ENGINES) {
   out.push(rec);
   console.log(`${r.lang} ${e.name.padEnd(10)} ${rec.ok ? (rec.meditron_named ? "NAMED" : "-----") + (rec.meditron_cited ? "+cited" : "      ") : "ERR"} first=${rec.first_named ?? "-"} | ${r.prompt.slice(0, 50)} ${rec.error ?? ""}`);
 }
-const file = `reports/data/ai-${today()}.json`;
+const file = `reports/data/ai-${list ? list + "-" : ""}${today()}.json`;
 writeFileSync(file, JSON.stringify({ source: "DataForSEO AI Optimization API (ChatGPT gpt-5.5, Gemini 3.5 Flash, Perplexity sonar-pro), web search on", date: today(), results: out }, null, 1));
 const ok = out.filter(r => r.ok);
 console.log(`wrote ${file} · ${ok.length}/${out.length} ok · named ${ok.filter(r => r.meditron_named).length} · cited ${ok.filter(r => r.meditron_cited).length} · spent $${spent.toFixed(2)}`);
