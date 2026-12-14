@@ -4,7 +4,7 @@ In Search Console, for each address: paste it into "Inspect any URL" at the top,
 
 Also once: Sitemaps → submit sitemap_de.xml (and sitemap.xml).
 
-## Today
+## Today (requested by Jonny, 14 Dec)
 1. https://www.meditron.ch/de/loesungen/ultraschall
 2. https://www.meditron.ch/de/produkte/samsung-hera-z20
 3. https://www.meditron.ch/de/produkte/samsung-r20
