@@ -41,6 +41,17 @@ ALT = {19: {"en": "Gynaecologist talking with a pregnant patient in the examinat
        21: {"en": "Ultrasound image with measurement markers", "de": "Ultraschallbild mit Messmarken", "fr": "Image échographique avec repères de mesure", "it": "Immagine ecografica con marcatori di misura"},
        23: {"en": "Practitioner next to an ultrasound system in an examination room", "de": "Fachperson neben einem Ultraschallgerät im Untersuchungsraum", "fr": "Professionnelle à côté d'un échographe en salle d'examen", "it": "Professionista accanto a un ecografo in sala visita"}}
 
+# 15 Dec: model articles 29 (HERA Z20), 24 (R20), 32 (V8); covers are Samsung's own images from the meditron.ch product pages
+AUTH.update({29: ("Nikita Müller", "Christelle Sam-Hine"), 24: ("Dr. Henri Hagenmüller", "Christelle Sam-Hine"), 32: ("Christelle Sam-Hine", "Nikita Müller")})
+SLUG.update({29: {"en": "samsung-hera-z20-probes-options", "de": "samsung-hera-z20-schallkoepfe-optionen", "fr": "samsung-hera-z20-sondes-options", "it": "samsung-hera-z20-sonde-opzioni"},
+             24: {"en": "contrast-enhanced-ultrasound-ceus-system", "de": "kontrastmittel-ultraschall-ceus-geraet", "fr": "echographie-contraste-ceus-echographe", "it": "ecografia-contrasto-ceus-ecografo"},
+             32: {"en": "samsung-v8-probes-options", "de": "samsung-v8-schallkoepfe-optionen", "fr": "samsung-v8-sondes-options", "it": "samsung-v8-sonde-opzioni"}})
+DATE.update({29: "2026-12-24", 24: "2026-12-28", 32: "2026-12-29"})
+IMG.update({29: "articles/a29-samsung-hera-z20-scan.jpg", 24: "articles/a24-samsung-r20-mv-ceus.jpg", 32: "articles/a32-samsung-v8-images.jpg"})
+ALT.update({29: {"en": "Doctor examining a pregnant patient with the Samsung HERA Z20, 3D image on the monitor", "de": "Ärztin untersucht eine schwangere Patientin mit dem Samsung HERA Z20, 3D-Bild auf dem Monitor", "fr": "Médecin examinant une patiente enceinte avec le Samsung HERA Z20, image 3D à l'écran", "it": "Medico che esamina una paziente incinta con il Samsung HERA Z20, immagine 3D sul monitor"},
+            24: {"en": "Contrast-enhanced ultrasound with MV-CEUS TOA on the Samsung R20, B-mode image alongside", "de": "Kontrastmittel-Ultraschall mit MV-CEUS TOA am Samsung R20, daneben das B-Bild", "fr": "Échographie de contraste avec MV-CEUS TOA sur le Samsung R20, image en mode B à côté", "it": "Ecografia con contrasto con MV-CEUS TOA sul Samsung R20, accanto l'immagine B-mode"},
+            32: {"en": "Four Samsung V8 ultrasound images: hepatic vein, intercostal view, kidney with MV-Flow, liver with S-Shearwave Imaging", "de": "Vier Ultraschallbilder des Samsung V8: Lebervene, interkostale Ansicht, Niere mit MV-Flow, Leber mit S-Shearwave Imaging", "fr": "Quatre images échographiques du Samsung V8 : veine hépatique, vue intercostale, rein avec MV-Flow, foie avec S-Shearwave Imaging", "it": "Quattro immagini ecografiche del Samsung V8: vena epatica, vista intercostale, rene con MV-Flow, fegato con S-Shearwave Imaging"}})
+
 def strip(s): return html.unescape(re.sub('<[^>]+>', '', s)).strip()
 
 def convert(n, l):
