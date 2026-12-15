@@ -1,0 +1,47 @@
+{
+ "samsung-hera-z20-oder-v8-gynaekologie": {
+  "en": "samsung-hera-z20-or-v8-gynaecology",
+  "fr": "samsung-hera-z20-ou-v8-gynecologie",
+  "it": "samsung-hera-z20-o-v8-ginecologia"
+ },
+ "samsung-v7-v6-v5-vergleich": {
+  "en": "samsung-v7-vs-v6-vs-v5",
+  "fr": "samsung-v7-v6-v5-comparatif",
+  "it": "samsung-v7-v6-v5-confronto"
+ },
+ "schallkoepfe-gynaekologie-ultraschall-praxis": {
+  "en": "ultrasound-probes-gynaecology-practice",
+  "fr": "sondes-echographie-gynecologie-cabinet",
+  "it": "sonde-ecografia-ginecologia-studio"
+ },
+ "samsung-r20-radiologie-institute-spitaeler": {
+  "en": "samsung-r20-radiology-institutes-hospitals",
+  "fr": "samsung-r20-radiologie-instituts-hopitaux",
+  "it": "samsung-r20-radiologia-istituti-ospedali"
+ },
+ "samsung-schallkoepfe-ratgeber": {
+  "en": "samsung-ultrasound-probes-guide",
+  "fr": "sondes-echographie-samsung-guide",
+  "it": "sonde-ecografiche-samsung-guida"
+ },
+ "elastografie-kontrastmittel-3d-4d-ultraschall-optionen": {
+  "en": "elastography-contrast-3d-4d-ultrasound-options",
+  "fr": "elastographie-contraste-3d-4d-options-echographe",
+  "it": "elastografia-contrasto-3d-4d-opzioni-ecografo"
+ },
+ "ultraschallgeraet-gynaekologie-kaufen-checkliste": {
+  "en": "gynaecology-ultrasound-system-buying-checklist",
+  "fr": "echographe-gynecologie-checklist-achat",
+  "it": "ecografo-ginecologia-checklist-acquisto"
+ },
+ "elastographie-leber-ultraschallgeraet": {
+  "en": "liver-elastography-ultrasound-system",
+  "fr": "elastographie-foie-echographe",
+  "it": "elastografia-epatica-ecografo"
+ },
+ "dopplersonographie-ultraschallgeraet": {
+  "en": "doppler-ultrasound-system-requirements",
+  "fr": "echo-doppler-echographe-cabinet",
+  "it": "ecografia-doppler-ecografo"
+ }
+}
