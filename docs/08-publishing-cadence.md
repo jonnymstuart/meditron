@@ -60,15 +60,15 @@ Ordered. Status: live / staging / next. Keywords from docs/05-samsung-ultrasound
 | 21 | Elastographie der Leber: was das Gerät braucht | elastographie leber (50) → R20, V8, V7 | live 14 Dec (w44H5LzIG), in R20 Further reading |
 | 22 | Mammasonografie: Anforderungen an das Ultraschallgerät | mammasonographie (40) → R20, V8 | next |
 | 23 | Dopplersonographie: was das Gerät können muss | dopplersonographie (110), gefässultraschall → V8 | staging, planned Tue 15 Dec (draft kCn_40E5z) |
-| 24 | Kontrastmittel-Ultraschall (CEUS) in der Radiologie: Gerät und Ablauf | kontrastmittel ultraschall, ceus → R20 | next |
+| 24 | Kontrastmittel-Ultraschall (CEUS) in der Radiologie: Gerät und Ablauf | kontrastmittel ultraschall, ceus → R20 | staging, planned Mon 28 Dec (written 15 Dec, cover: R20 MV-CEUS image) |
 | 25 | Ein Ultraschallgerät für mehrere Fachrichtungen: wann der Samsung V8 passt | medizinisches ultraschallgerät (70), ultraschallgerät medizin → V8 | next |
 | 26 | Interventioneller Ultraschall und Fusionsbildgebung mit dem Samsung R20 | interventioneller ultraschall, fusionsbildgebung → R20 | next |
 | 27 | Samsung HERA Z20, R20 und V8: die Premium-Klasse im Vergleich | samsung ultraschall, samsung hera z20, samsung r20, samsung v8 → all three | next |
 | 28 | Samsung Medison: wer hinter Samsung Ultraschall steht | samsung medison, samsung ultraschall → Samsung hub | next, after 29–32 (hub support, not a model article) |
-| 29 | Samsung HERA Z20 konfigurieren: Schallköpfe, 3D/4D und Optionen | samsung hera z20 schallkopf, hera z20 optionen → HERA Z20 | next |
+| 29 | Samsung HERA Z20 konfigurieren: Schallköpfe, 3D/4D und Optionen | samsung hera z20 schallkopf, hera z20 optionen → HERA Z20 | staging, planned Thu 24 Dec (cover: Samsung HERA Z20 scan photo) |
 | 30 | Was bestimmt den Preis eines Premium-Ultraschallgeräts für die Gynäkologie? | ultraschallgerät gynäkologie preise (CPC CHF 5.59) → HERA Z20 | next |
-| 31 | Ultraschall für den Bewegungsapparat: Anforderungen an das Gerät | ultraschall bewegungsapparat gerät (no overlap with 17) → V8 | next |
-| 32 | Samsung V8 konfigurieren: Schallköpfe und Optionen für die Gemeinschaftspraxis | samsung v8 schallkopf → V8 | next |
+| 31 | Ultraschall für den Bewegungsapparat: Anforderungen an das Gerät | ultraschall bewegungsapparat gerät (no overlap with 17) → V8 | skipped 15 Dec: overlaps live article 17 (sports medicine); revisit with a narrower angle |
+| 32 | Samsung V8 konfigurieren: Schallköpfe und Optionen für die Gemeinschaftspraxis | samsung v8 schallkopf → V8 | staging, planned Tue 29 Dec (cover: V8 four-panel image) |
 
 Add topics at the bottom; never reorder live or staged rows.
 
@@ -83,3 +83,5 @@ Add topics at the bottom; never reorder live or staged rows.
 
 ## Article images (rule from Jonny, 10 Nov 2026)
 Never use a cut-out or product shot on a white or transparent background as an article image. Always use an in-context photo from Jonny's Drive folder "Meditron Artcile images" (`1w9VlT5faUG7nHfYkX6sUgQlUGHp1ajcf`), picked for relevance to the article, and avoid the same photo on neighbouring articles. The Samsung product photos used on 10 Nov for articles 1, 3, 5, 7, 9 and 11 broke this rule and are being replaced.
+
+Note 15 Dec: the Monday draft run of 14 Dec created Framer drafts 20, 22, 25 and 28, but its repo files (a20/a22/a25/a28 drafts and its build-articles.py entries) were never pushed to git. The Framer drafts are the only copy.
