@@ -1,0 +1,30 @@
+{
+ "en": {
+  "href": "/news-events/prenatal-diagnostics-ultrasound-system",
+  "title": "Prenatal diagnostics: what the system must do",
+  "text": "Image quality, standard planes, fetal heart and brain, with the HERA Z20."
+ },
+ "de": {
+  "href": "https://www.meditron.ch/de/aktuelles/praenataldiagnostik-ultraschallgeraet",
+  "title": "Pränataldiagnostik: was das Gerät können muss",
+  "text": "Bildqualität, Standardebenen, fetales Herz und Gehirn, mit dem HERA Z20."
+ },
+ "fr": {
+  "href": "https://www.meditron.ch/fr/actualites/diagnostic-prenatal-echographe",
+  "title": "Diagnostic prénatal : l'échographe qu'il faut",
+  "text": "Qualité d'image, plans standard, cœur et cerveau fœtaux, avec le HERA Z20."
+ },
+ "it": {
+  "href": "https://www.meditron.ch/it/news-ed-eventi/diagnosi-prenatale-ecografo",
+  "title": "Diagnosi prenatale: cosa deve fare l'ecografo",
+  "text": "Qualità d'immagine, piani standard, cuore e cervello fetale, con l'HERA Z20."
+ },
+ "trim": [
+  ", explained by Meditron, Samsung Healthcare partner since 2012",
+  ", erklärt von Meditron, Samsung Healthcare Partner seit 2012",
+  ", expliqué par Meditron, partenaire Samsung Healthcare depuis 2012",
+  " et réparation des sondes",
+  ", spiegato da Meditron, partner Samsung Healthcare dal 2012",
+  " e riparazione delle sonde"
+ ]
+}

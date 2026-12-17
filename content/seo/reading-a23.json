@@ -1,0 +1,34 @@
+{
+ "en": {
+  "href": "/news-events/doppler-ultrasound-system-requirements",
+  "title": "Doppler ultrasound: what the system must do",
+  "text": "Colour, PW and vessel scanning in the practice, with the V8."
+ },
+ "de": {
+  "href": "https://www.meditron.ch/de/aktuelles/dopplersonographie-ultraschallgeraet",
+  "title": "Dopplersonographie: was das Gerät können muss",
+  "text": "Farbdoppler, PW und Gefässe in der Praxis, mit dem V8."
+ },
+ "fr": {
+  "href": "https://www.meditron.ch/fr/actualites/echo-doppler-echographe-cabinet",
+  "title": "Écho-Doppler : ce que l'échographe doit faire",
+  "text": "Doppler couleur, pulsé et vaisseaux au cabinet, avec le V8."
+ },
+ "it": {
+  "href": "https://www.meditron.ch/it/news-ed-eventi/ecografia-doppler-ecografo",
+  "title": "Ecografia Doppler: cosa deve fare l'ecografo",
+  "text": "Color Doppler, PW e vasi in studio, con il V8."
+ },
+ "trim": [
+  ", explained by Meditron, Samsung Healthcare partner since 2012",
+  ", erklärt von Meditron, Samsung Healthcare Partner seit 2012",
+  ", expliqué par Meditron, partenaire Samsung Healthcare depuis 2012",
+  " et réparation des sondes",
+  ", spiegato da Meditron, partner Samsung Healthcare dal 2012",
+  " e riparazione delle sonde",
+  ", plus die Schweizer Anforderungen, die zuerst zu prüfen sind",
+  ", sans oublier les exigences suisses à vérifier en priorité",
+  ", plus the Swiss requirements to check first",
+  ", più i requisiti svizzeri da verificare per primi"
+ ]
+}
