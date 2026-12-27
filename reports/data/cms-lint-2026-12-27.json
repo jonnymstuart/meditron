@@ -9,22 +9,6 @@
  },
  {
   "sev": "warning",
-  "rule": "Too short",
-  "slug": "pro-rt-ed-cbct",
-  "l": "en",
-  "field": "Meta Title (max 60)",
-  "detail": "10 < 20: Meta Title"
- },
- {
-  "sev": "warning",
-  "rule": "Too short",
-  "slug": "pro-rt-ed-cbct",
-  "l": "en",
-  "field": "Meta Description (120–155)",
-  "detail": "16 < 120: Meta Description"
- },
- {
-  "sev": "warning",
   "rule": "Too long",
   "slug": "pro-rt-ed-cbct",
   "l": "en",
@@ -41,14 +25,6 @@
  },
  {
   "sev": "warning",
-  "rule": "Meta Title without 'Meditron'",
-  "slug": "pro-rt-ed-cbct",
-  "l": "en",
-  "field": "Meta Title (max 60)",
-  "detail": "Meta Title"
- },
- {
-  "sev": "warning",
   "rule": "Bold text (house style: no bold)",
   "slug": "pro-rt-ed-cbct",
   "l": "en",
@@ -56,124 +32,28 @@
   "detail": ""
  },
  {
-  "sev": "error",
-  "rule": "Required field empty",
-  "slug": "pro-rt-ed-cbct",
-  "l": "de",
-  "field": "Name (max 60)",
-  "detail": ""
- },
- {
-  "sev": "error",
-  "rule": "Required field empty",
-  "slug": "pro-rt-ed-cbct",
-  "l": "de",
-  "field": "H1 (max 70)",
-  "detail": ""
- },
- {
-  "sev": "error",
-  "rule": "Required field empty",
+  "sev": "warning",
+  "rule": "Too long",
   "slug": "pro-rt-ed-cbct",
   "l": "de",
   "field": "Description (300–600 characters)",
-  "detail": ""
+  "detail": "1140 > 600: In der CBCT-Bildgebung werden die CT-Zahlen durch Streustrahlung und s…"
  },
  {
-  "sev": "error",
-  "rule": "Required field empty",
-  "slug": "pro-rt-ed-cbct",
-  "l": "de",
-  "field": "Meta Title (max 60)",
-  "detail": ""
- },
- {
-  "sev": "error",
-  "rule": "Required field empty",
-  "slug": "pro-rt-ed-cbct",
-  "l": "de",
-  "field": "Meta Description (120–155)",
-  "detail": ""
- },
- {
-  "sev": "error",
-  "rule": "Required field empty",
-  "slug": "pro-rt-ed-cbct",
-  "l": "fr",
-  "field": "Name (max 60)",
-  "detail": ""
- },
- {
-  "sev": "error",
-  "rule": "Required field empty",
-  "slug": "pro-rt-ed-cbct",
-  "l": "fr",
-  "field": "H1 (max 70)",
-  "detail": ""
- },
- {
-  "sev": "error",
-  "rule": "Required field empty",
+  "sev": "warning",
+  "rule": "Too long",
   "slug": "pro-rt-ed-cbct",
   "l": "fr",
   "field": "Description (300–600 characters)",
-  "detail": ""
+  "detail": "1210 > 600: En imagerie CBCT, les nombres CT sont influencés par le rayonnement di…"
  },
  {
-  "sev": "error",
-  "rule": "Required field empty",
-  "slug": "pro-rt-ed-cbct",
-  "l": "fr",
-  "field": "Meta Title (max 60)",
-  "detail": ""
- },
- {
-  "sev": "error",
-  "rule": "Required field empty",
-  "slug": "pro-rt-ed-cbct",
-  "l": "fr",
-  "field": "Meta Description (120–155)",
-  "detail": ""
- },
- {
-  "sev": "error",
-  "rule": "Required field empty",
-  "slug": "pro-rt-ed-cbct",
-  "l": "it",
-  "field": "Name (max 60)",
-  "detail": ""
- },
- {
-  "sev": "error",
-  "rule": "Required field empty",
-  "slug": "pro-rt-ed-cbct",
-  "l": "it",
-  "field": "H1 (max 70)",
-  "detail": ""
- },
- {
-  "sev": "error",
-  "rule": "Required field empty",
+  "sev": "warning",
+  "rule": "Too long",
   "slug": "pro-rt-ed-cbct",
   "l": "it",
   "field": "Description (300–600 characters)",
-  "detail": ""
- },
- {
-  "sev": "error",
-  "rule": "Required field empty",
-  "slug": "pro-rt-ed-cbct",
-  "l": "it",
-  "field": "Meta Title (max 60)",
-  "detail": ""
- },
- {
-  "sev": "error",
-  "rule": "Required field empty",
-  "slug": "pro-rt-ed-cbct",
-  "l": "it",
-  "field": "Meta Description (120–155)",
-  "detail": ""
+  "detail": "1209 > 600: Nell'imaging CBCT i numeri CT sono influenzati dalla radiazione diffus…"
  },
  {
   "sev": "warning",
@@ -12969,14 +12849,6 @@
  },
  {
   "sev": "warning",
-  "rule": "Meta Title without 'Meditron'",
-  "slug": "a-new-era-in-test-device-user-interfacing",
-  "l": "de",
-  "field": "Meta Title (max 60)",
-  "detail": "vPad-ES2 Eine neue Ära für die Benutzeroberfläche von Prüfge"
- },
- {
-  "sev": "warning",
   "rule": "Bold text (house style: no bold)",
   "slug": "a-new-era-in-test-device-user-interfacing",
   "l": "de",
@@ -12990,14 +12862,6 @@
   "l": "fr",
   "field": "Name (max 60)",
   "detail": "78 > 60: vPad-ES2 : Une nouvelle ère dans l'interface utilisateur des appareils…"
- },
- {
-  "sev": "error",
-  "rule": "Too long",
-  "slug": "a-new-era-in-test-device-user-interfacing",
-  "l": "fr",
-  "field": "H1 (max 70)",
-  "detail": "78 > 70: vPad-ES2 : Une nouvelle ère dans l'interface utilisateur des appareils…"
  },
  {
   "sev": "warning",
@@ -13022,14 +12886,6 @@
   "l": "fr",
   "field": "Meta Description (120–155)",
   "detail": "sans fil) à une plateforme de mesure pour former un système…"
- },
- {
-  "sev": "warning",
-  "rule": "Meta Title without 'Meditron'",
-  "slug": "a-new-era-in-test-device-user-interfacing",
-  "l": "fr",
-  "field": "Meta Title (max 60)",
-  "detail": "vPad-ES2 : Une nouvelle ère dans l'interface utilisateur des"
  },
  {
   "sev": "warning",
@@ -13070,14 +12926,6 @@
   "l": "it",
   "field": "Meta Description (120–155)",
   "detail": "(cablato o wireless) con una piattaforma di misurazione per…"
- },
- {
-  "sev": "warning",
-  "rule": "Meta Title without 'Meditron'",
-  "slug": "a-new-era-in-test-device-user-interfacing",
-  "l": "it",
-  "field": "Meta Title (max 60)",
-  "detail": "vPad-ES2 Una Nuova Era nell'Interfaccia Utente dei Dispositi"
  },
  {
   "sev": "warning",
@@ -14257,14 +14105,6 @@
  },
  {
   "sev": "warning",
-  "rule": "Meta Title without 'Meditron'",
-  "slug": "riideye-series-isotope-identifiers",
-  "l": "en",
-  "field": "Meta Title (max 60)",
-  "detail": "RIIDEye™ X/M Series Handheld Radiation Isotope Identifiers"
- },
- {
-  "sev": "warning",
   "rule": "Too long",
   "slug": "riideye-series-isotope-identifiers",
   "l": "de",
@@ -14294,14 +14134,6 @@
   "l": "de",
   "field": "Meta Description (120–155)",
   "detail": "liche Gesundheit und Sicherheit mit tragbaren, robusten und…"
- },
- {
-  "sev": "warning",
-  "rule": "Meta Title without 'Meditron'",
-  "slug": "riideye-series-isotope-identifiers",
-  "l": "de",
-  "field": "Meta Title (max 60)",
-  "detail": "RIIDEye™ X/M-Serie Handheld-Strahlungs-Isotopenidentifikatio"
  },
  {
   "sev": "warning",
@@ -14337,14 +14169,6 @@
  },
  {
   "sev": "warning",
-  "rule": "Meta Title without 'Meditron'",
-  "slug": "riideye-series-isotope-identifiers",
-  "l": "fr",
-  "field": "Meta Title (max 60)",
-  "detail": "Identificateurs portatifs d'isotopes radioactifs RIIDEye™ sé"
- },
- {
-  "sev": "warning",
   "rule": "Too long",
   "slug": "riideye-series-isotope-identifiers",
   "l": "it",
@@ -14374,14 +14198,6 @@
   "l": "it",
   "field": "Meta Description (120–155)",
   "detail": "a potenziali minacce alla salute e alla sicurezza pubblica,…"
- },
- {
-  "sev": "warning",
-  "rule": "Meta Title without 'Meditron'",
-  "slug": "riideye-series-isotope-identifiers",
-  "l": "it",
-  "field": "Meta Title (max 60)",
-  "detail": "Identificatori portatili di isotopi radioattivi RIIDEye™ ser"
  },
  {
   "sev": "warning",
@@ -15889,14 +15705,6 @@
  },
  {
   "sev": "warning",
-  "rule": "Meta Title without 'Meditron'",
-  "slug": "radeye-nl-neutron-detector",
-  "l": "de",
-  "field": "Meta Title (max 60)",
-  "detail": "RadEye™ NL hochempfindliche Personendosimeter für Neutronens"
- },
- {
-  "sev": "warning",
   "rule": "Bold text (house style: no bold)",
   "slug": "radeye-nl-neutron-detector",
   "l": "de",
@@ -15910,14 +15718,6 @@
   "l": "fr",
   "field": "Name (max 60)",
   "detail": "80 > 60: Détecteurs de rayonnement neutronique individuels à haute sensibilité …"
- },
- {
-  "sev": "error",
-  "rule": "Too long",
-  "slug": "radeye-nl-neutron-detector",
-  "l": "fr",
-  "field": "H1 (max 70)",
-  "detail": "80 > 70: Détecteurs de rayonnement neutronique individuels à haute sensibilité …"
  },
  {
   "sev": "warning",
@@ -15937,14 +15737,6 @@
  },
  {
   "sev": "warning",
-  "rule": "Meta Title without 'Meditron'",
-  "slug": "radeye-nl-neutron-detector",
-  "l": "fr",
-  "field": "Meta Title (max 60)",
-  "detail": "Détecteurs de rayonnement neutronique individuels à haute se"
- },
- {
-  "sev": "warning",
   "rule": "Bold text (house style: no bold)",
   "slug": "radeye-nl-neutron-detector",
   "l": "fr",
@@ -15958,14 +15750,6 @@
   "l": "it",
   "field": "Name (max 60)",
   "detail": "77 > 60: Rivelatori personali di radiazioni neutroniche ad alta sensibilità Rad…"
- },
- {
-  "sev": "error",
-  "rule": "Too long",
-  "slug": "radeye-nl-neutron-detector",
-  "l": "it",
-  "field": "H1 (max 70)",
-  "detail": "77 > 70: Rivelatori personali di radiazioni neutroniche ad alta sensibilità Rad…"
  },
  {
   "sev": "warning",
@@ -15990,14 +15774,6 @@
   "l": "it",
   "field": "Meta Description (120–155)",
   "detail": "tori di radiazioni neutroniche tascabili, leggeri e ad alta…"
- },
- {
-  "sev": "warning",
-  "rule": "Meta Title without 'Meditron'",
-  "slug": "radeye-nl-neutron-detector",
-  "l": "it",
-  "field": "Meta Title (max 60)",
-  "detail": "Rivelatori personali di radiazioni neutroniche ad alta sensi"
  },
  {
   "sev": "warning",
@@ -16609,22 +16385,6 @@
  },
  {
   "sev": "warning",
-  "rule": "Meta Title without 'Meditron'",
-  "slug": "riideye-x-m-isotope-identifiers",
-  "l": "en",
-  "field": "Meta Title (max 60)",
-  "detail": "RIIDEye™ X/M Series Handheld Radiation Isotope Identifiers"
- },
- {
-  "sev": "error",
-  "rule": "Duplicate Meta Title",
-  "slug": "riideye-x-m-isotope-identifiers",
-  "l": "en",
-  "field": "Meta Title (max 60)",
-  "detail": "same as riideye-series-isotope-identifiers"
- },
- {
-  "sev": "warning",
   "rule": "Bold text (house style: no bold)",
   "slug": "riideye-x-m-isotope-identifiers",
   "l": "en",
@@ -16662,14 +16422,6 @@
   "l": "de",
   "field": "Meta Description (120–155)",
   "detail": "n, robusten und einsatzbereiten Geräten, um auf potenzielle…"
- },
- {
-  "sev": "warning",
-  "rule": "Meta Title without 'Meditron'",
-  "slug": "riideye-x-m-isotope-identifiers",
-  "l": "de",
-  "field": "Meta Title (max 60)",
-  "detail": "Tragbare Radionuklid-Identifikationsgeräte der RIIDEye™ X/M-"
  },
  {
   "sev": "warning",
@@ -16713,22 +16465,6 @@
  },
  {
   "sev": "warning",
-  "rule": "Meta Title without 'Meditron'",
-  "slug": "riideye-x-m-isotope-identifiers",
-  "l": "fr",
-  "field": "Meta Title (max 60)",
-  "detail": "Identificateurs portatifs d'isotopes radioactifs RIIDEye™ sé"
- },
- {
-  "sev": "error",
-  "rule": "Duplicate Meta Title",
-  "slug": "riideye-x-m-isotope-identifiers",
-  "l": "fr",
-  "field": "Meta Title (max 60)",
-  "detail": "same as riideye-series-isotope-identifiers"
- },
- {
-  "sev": "warning",
   "rule": "Bold text (house style: no bold)",
   "slug": "riideye-x-m-isotope-identifiers",
   "l": "fr",
@@ -16766,22 +16502,6 @@
   "l": "it",
   "field": "Meta Description (120–155)",
   "detail": "a potenziali minacce alla salute e alla sicurezza pubblica,…"
- },
- {
-  "sev": "warning",
-  "rule": "Meta Title without 'Meditron'",
-  "slug": "riideye-x-m-isotope-identifiers",
-  "l": "it",
-  "field": "Meta Title (max 60)",
-  "detail": "Identificatori portatili di isotopi radioattivi RIIDEye™ ser"
- },
- {
-  "sev": "error",
-  "rule": "Duplicate Meta Title",
-  "slug": "riideye-x-m-isotope-identifiers",
-  "l": "it",
-  "field": "Meta Title (max 60)",
-  "detail": "same as riideye-series-isotope-identifiers"
  },
  {
   "sev": "warning",
