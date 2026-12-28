@@ -43,3 +43,16 @@ For anyone adding or editing a product in Framer (CMS → Products). The limits 
 ## What the check looks for
 
 Required fields empty; length limits; Meta Description cut off with "…"; duplicate Meta Titles; H1 in capitals; untranslated DE/FR/IT; "ß"; IT text saying "Switzerland"; prices; bold; half-filled Technical Data rows; FAQ questions without answers; missing images; slugs that are not lowercase-with-hyphens.
+
+## Other collections (limits added 28 Dec 2026)
+
+The same rule now applies to News & Events, Solutions, FAQ and Teams: the limit is in the field name, and `cms-lint.mjs` checks it (script: `scripts/framer/cms-fields-other.mjs`). Framer has no hard character limit for CMS fields, so the name and the check are the guard.
+
+| Collection | Field | Limit | Why |
+|---|---|---|---|
+| News & Events | Title | max 49 | Google shows it as "Title \| Meditron", cut after about 60 |
+| News & Events | Introduction | 120–155 | Used as the Google description |
+| Solutions | Meta Title / Meta Description / H1 | 60 / 120–155 / 70 | Google |
+| Solutions | Title, Description, Hero Titles and Descriptions, SEO Intro, Intro Side, Guide, Price texts, button and comparison labels | 20–750, in each field name | Layout: longer text breaks the hub page |
+| FAQ | Question / Answer | 90 / 350 | Readable on phone, quotable by AI answers |
+| Teams | Name / Role / Description | 40 / 60 / 200 | Team cards |
