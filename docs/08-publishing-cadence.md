@@ -56,15 +56,15 @@ Ordered. Status: live / staging / next. Keywords from docs/05-samsung-ultrasound
 | 17 | Ultraschallgerät für die Physiotherapie und Sportmedizin | ultraschall physiotherapie gerät | live 8 Dec (planned 11 Dec, went live early) |
 | 18 | DICOM, PACS und Praxissoftware: Ultraschallbilder richtig anbinden | dicom ultraschall praxissoftware | live 25 Dec (written by the draft routine; published by hand with Jonny's go) |
 | 19 | Ultraschallgerät Gynäkologie kaufen: Checkliste | ultraschallgerät gynäkologie kaufen, ultraschallgerät frauenarzt, ultraschallgerät gynäkologie preise → HERA Z20 | live 11 Dec (gmpzmvE4b), in HERA Z20 Further reading |
-| 20 | Pränataldiagnostik: was das Ultraschallgerät können muss | pränataldiagnostik ultraschall, fetale echokardiographie → HERA Z20 | next |
+| 20 | Pränataldiagnostik: was das Ultraschallgerät können muss | pränataldiagnostik ultraschall, fetale echokardiographie → HERA Z20 | live (written by the draft routine) |
 | 21 | Elastographie der Leber: was das Gerät braucht | elastographie leber (50) → R20, V8, V7 | live 14 Dec (w44H5LzIG), in R20 Further reading |
-| 22 | Mammasonografie: Anforderungen an das Ultraschallgerät | mammasonographie (40) → R20, V8 | next |
+| 22 | Mammasonografie: Anforderungen an das Ultraschallgerät | mammasonographie (40) → R20, V8 | live (written by the draft routine) |
 | 23 | Dopplersonographie: was das Gerät können muss | dopplersonographie (110), gefässultraschall → V8 | staging, planned Tue 15 Dec (draft kCn_40E5z) |
 | 24 | Kontrastmittel-Ultraschall (CEUS) in der Radiologie: Gerät und Ablauf | kontrastmittel ultraschall, ceus → R20 | live 27 Dec (published early with Jonny's go) |
-| 25 | Ein Ultraschallgerät für mehrere Fachrichtungen: wann der Samsung V8 passt | medizinisches ultraschallgerät (70), ultraschallgerät medizin → V8 | next |
+| 25 | Ein Ultraschallgerät für mehrere Fachrichtungen: wann der Samsung V8 passt | medizinisches ultraschallgerät (70), ultraschallgerät medizin → V8 | live (written by the draft routine) |
 | 26 | Interventioneller Ultraschall und Fusionsbildgebung mit dem Samsung R20 | interventioneller ultraschall, fusionsbildgebung → R20 | live 27 Dec (written by the draft routine; published early with Jonny's go) |
-| 27 | Samsung HERA Z20, R20 und V8: die Premium-Klasse im Vergleich | samsung ultraschall, samsung hera z20, samsung r20, samsung v8 → all three | next |
-| 28 | Samsung Medison: wer hinter Samsung Ultraschall steht | samsung medison, samsung ultraschall → Samsung hub | next, after 29–32 (hub support, not a model article) |
+| 27 | Samsung HERA Z20, R20 und V8: die Premium-Klasse im Vergleich | samsung ultraschall, samsung hera z20, samsung r20, samsung v8 → all three | live 29 Dec (hVZorbSwf, written by hand; cover: three Samsung images from the product pages; no infographic, the article has its own comparison table) |
+| 28 | Samsung Medison: wer hinter Samsung Ultraschall steht | samsung medison, samsung ultraschall → Samsung hub | live (written by the draft routine) |
 | 29 | Samsung HERA Z20 konfigurieren: Schallköpfe, 3D/4D und Optionen | samsung hera z20 schallkopf, hera z20 optionen → HERA Z20 | live 25 Dec (routine runs of 24 and 25 Dec stopped without publishing; published by hand with Jonny's go), in HERA Z20 Further reading |
 | 30 | Was bestimmt den Preis eines Premium-Ultraschallgeräts für die Gynäkologie? | ultraschallgerät gynäkologie preise (CPC CHF 5.59) → HERA Z20 | live 27 Dec (written by the draft routine; published early with Jonny's go) |
 | 31 | Ultraschall für den Bewegungsapparat: Anforderungen an das Gerät | ultraschall bewegungsapparat gerät (no overlap with 17) → V8 | skipped 15 Dec: overlaps live article 17 (sports medicine); revisit with a narrower angle |
