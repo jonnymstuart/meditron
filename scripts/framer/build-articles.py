@@ -52,6 +52,16 @@ ALT.update({29: {"en": "Doctor examining a pregnant patient with the Samsung HER
             24: {"en": "Contrast-enhanced ultrasound with MV-CEUS TOA on the Samsung R20, B-mode image alongside", "de": "Kontrastmittel-Ultraschall mit MV-CEUS TOA am Samsung R20, daneben das B-Bild", "fr": "Échographie de contraste avec MV-CEUS TOA sur le Samsung R20, image en mode B à côté", "it": "Ecografia con contrasto con MV-CEUS TOA sul Samsung R20, accanto l'immagine B-mode"},
             32: {"en": "Four Samsung V8 ultrasound images: hepatic vein, intercostal view, kidney with MV-Flow, liver with S-Shearwave Imaging", "de": "Vier Ultraschallbilder des Samsung V8: Lebervene, interkostale Ansicht, Niere mit MV-Flow, Leber mit S-Shearwave Imaging", "fr": "Quatre images échographiques du Samsung V8 : veine hépatique, vue intercostale, rein avec MV-Flow, foie avec S-Shearwave Imaging", "it": "Quattro immagini ecografiche del Samsung V8: vena epatica, vista intercostale, rene con MV-Flow, fegato con S-Shearwave Imaging"}})
 
+# 29 Dec: article 27 (all three models); cover = three Samsung images from the meditron.ch product pages (not used on other articles)
+AUTH.update({27: ("Dr. Henri Hagenmüller", "Nikita Müller")})
+SLUG.update({27: {"en": "samsung-hera-z20-r20-v8-compared", "de": "samsung-hera-z20-r20-v8-vergleich", "fr": "samsung-hera-z20-r20-v8-comparatif", "it": "samsung-hera-z20-r20-v8-confronto"}})
+DATE.update({27: "2026-12-29"})
+IMG.update({27: "articles/a27-samsung-hera-r20-v8-images.jpg"})
+ALT.update({27: {"en": "Three Samsung ultrasound images: 3D fetus on the HERA Z20, microvascular flow on the R20, colour and spectral Doppler on the V8",
+                 "de": "Drei Samsung Ultraschallbilder: 3D-Fetus am HERA Z20, mikrovaskulärer Fluss am R20, Farb- und Spektraldoppler am V8",
+                 "fr": "Trois images échographiques Samsung : fœtus en 3D sur le HERA Z20, flux microvasculaire sur le R20, Doppler couleur et spectral sur le V8",
+                 "it": "Tre immagini ecografiche Samsung: feto in 3D sull'HERA Z20, flusso microvascolare sull'R20, Doppler a colori e spettrale sul V8"}})
+
 def strip(s): return html.unescape(re.sub('<[^>]+>', '', s)).strip()
 
 def convert(n, l):
