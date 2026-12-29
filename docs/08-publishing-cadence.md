@@ -69,6 +69,11 @@ Ordered. Status: live / staging / next. Keywords from docs/05-samsung-ultrasound
 | 30 | Was bestimmt den Preis eines Premium-Ultraschallgeräts für die Gynäkologie? | ultraschallgerät gynäkologie preise (CPC CHF 5.59) → HERA Z20 | live 27 Dec (written by the draft routine; published early with Jonny's go) |
 | 31 | Ultraschall für den Bewegungsapparat: Anforderungen an das Gerät | ultraschall bewegungsapparat gerät (no overlap with 17) → V8 | skipped 15 Dec: overlaps live article 17 (sports medicine); revisit with a narrower angle |
 | 32 | Samsung V8 konfigurieren: Schallköpfe und Optionen für die Gemeinschaftspraxis | samsung v8 schallkopf → V8 | live 27 Dec (published early with Jonny's go) |
+| 33 | Gynäkologischer Ultraschall: Gebärmutter, Eierstöcke, Kinderwunsch – was das Gerät können muss | gebärmutter ultraschall (90, CPC CHF 8.09), endometriose ultraschall (140), zyklusmonitoring (30), follikel ultraschall (20) → HERA Z20 | next, planned Mon 4 Jan (plan 29 Dec) |
+| 34 | Schilddrüsensonographie: was das Ultraschallgerät können muss | ultraschall schilddrüse (110), sonographie schilddrüse (50), schilddrüsensonographie (30) → R20, V8 | next, planned Tue 5 Jan (plan 29 Dec) |
+| 35 | Ultraschallgestützte Regionalanästhesie: was das Gerät braucht | regionalanästhesie ultraschall, ultraschall nervenblockade, sonographie regionalanästhesie (10 each; NerveTrack) → V8 | next, planned Thu 7 Jan (plan 29 Dec) |
+| 36 | Refresh, no new page: Duplexsonographie into the Doppler article (23), Ersttrimester- and Organscreening into the prenatal article (20) | duplexsonographie (320), ersttrimesterscreening (140), organscreening (90) | next, planned Fri 8 Jan (plan 29 Dec) |
+| 37 | Schallkopf defekt: Prüfung, Reparatur und Ersatz in der Schweiz | ultraschallsonden reparatur (Search Console: 32 impressions, position 20) → service, model pages | needs Meditron's probe-repair facts |
 
 Add topics at the bottom; never reorder live or staged rows.
 

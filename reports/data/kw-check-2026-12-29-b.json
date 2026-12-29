@@ -1,0 +1,96 @@
+{
+ "source": "DataForSEO Google Ads search_volume, Switzerland, German",
+ "date": "2026-12-29",
+ "rows": [
+  {
+   "kw": "endometriose ultraschall",
+   "vol": 140,
+   "comp": "LOW",
+   "cpc": null
+  },
+  {
+   "kw": "gebärmutter ultraschall",
+   "vol": 90,
+   "comp": "LOW",
+   "cpc": 8.09
+  },
+  {
+   "kw": "zyklusmonitoring",
+   "vol": 30,
+   "comp": "HIGH",
+   "cpc": 5.38
+  },
+  {
+   "kw": "brustultraschall",
+   "vol": 30,
+   "comp": "MEDIUM",
+   "cpc": 1
+  },
+  {
+   "kw": "follikel ultraschall",
+   "vol": 20,
+   "comp": "LOW",
+   "cpc": null
+  },
+  {
+   "kw": "follikelmonitoring",
+   "vol": 10,
+   "comp": "LOW",
+   "cpc": null
+  },
+  {
+   "kw": "follikelmessung",
+   "vol": 10,
+   "comp": "LOW",
+   "cpc": null
+  },
+  {
+   "kw": "3d ultraschall gebärmutter",
+   "vol": 10,
+   "comp": "LOW",
+   "cpc": null
+  },
+  {
+   "kw": "brustultraschall frauenarzt",
+   "vol": 10,
+   "comp": "MEDIUM",
+   "cpc": 2.11
+  },
+  {
+   "kw": "kinderwunsch ultraschall",
+   "vol": null,
+   "comp": null,
+   "cpc": null
+  },
+  {
+   "kw": "kinderwunschbehandlung ultraschall",
+   "vol": null,
+   "comp": null,
+   "cpc": null
+  },
+  {
+   "kw": "reproduktionsmedizin ultraschall",
+   "vol": null,
+   "comp": null,
+   "cpc": null
+  },
+  {
+   "kw": "schilddrüse ultraschall gerät",
+   "vol": null,
+   "comp": null,
+   "cpc": null
+  },
+  {
+   "kw": "sonographie regionalanästhesie kurs",
+   "vol": null,
+   "comp": null,
+   "cpc": null
+  },
+  {
+   "kw": "nervenblock ultraschall",
+   "vol": null,
+   "comp": null,
+   "cpc": null
+  }
+ ]
+}
